@@ -1,1 +1,0 @@
-import{Zr as e,nr as t,xa as n}from"./index-BAGiiFl8.js";var r=n();function i({cles:n}){return t(),n.some(t=>e(t)!=null)?null:(0,r.jsxs)(`div`,{className:`bandeau-exemple noprint`,role:`status`,children:[(0,r.jsx)(`b`,{children:`Exemple`}),` : modifiez les valeurs pour votre client.`]})}export{i as t};
