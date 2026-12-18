@@ -1,0 +1,1 @@
+import{ga as e,qo as t,wa as n}from"./index-ozFOqsz2.js";var r=t();function i({cles:t}){return e(),t.some(e=>n(e)!=null)?null:r.jsxs(`div`,{className:`bandeau-exemple noprint`,role:`status`,children:[r.jsx(`b`,{children:`Exemple`}),` : modifiez les valeurs pour votre client.`]})}export{i as t};
