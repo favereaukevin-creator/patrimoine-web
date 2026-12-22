@@ -1,0 +1,1 @@
+import{ts as e}from"./index-DcLyf7A_.js";var t=e(((e,t)=>{t.exports={}}));export default t();

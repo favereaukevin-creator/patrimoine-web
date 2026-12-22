@@ -1,0 +1,1 @@
+import{Ea as e,Yo as t,va as n}from"./index-DcLyf7A_.js";var r=t();function i({cles:t}){return n(),t.some(t=>e(t)!=null)?null:r.jsxs(`div`,{className:`bandeau-exemple noprint`,role:`status`,children:[r.jsx(`b`,{children:`Exemple`}),` : modifiez les valeurs pour votre client.`]})}export{i as t};
