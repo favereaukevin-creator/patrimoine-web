@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-22",
+  "prepareLe": "2026-12-22T18:21:01Z",
+  "scpi": {
+    "ActivImmo": {
+      "tauxDistribution": {
+        "valeur": "5,49 % (2025)",
+        "statut": "verifie",
+        "source": "Plaquette Alderan, 02/07/2026",
+        "lien": "https://alderan.fr/wp-content/uploads/2026/04/20260702-Plaquette-Commerciale-ActivImmo.pdf"
+      },
+      "delaiJouissance": {
+        "valeur": "5 mois",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Alderan",
+        "lien": "https://francescpi.com/scpi-de-rendement/activimmo/bi/activimmo-bulletin-2026-t3.pdf"
+      },
+      "tof": {
+        "valeur": "91,5 % (T3 2026)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Alderan",
+        "lien": "https://francescpi.com/scpi-de-rendement/activimmo/bi/activimmo-bulletin-2026-t3.pdf"
+      },
+      "alerte": "Taux d'occupation financier en baisse : 91,5 % au 30/09/2026, contre 93,3 % au 30/06/2026 (bulletins Alderan). Prix de part passé de 610 € à 613,50 € au 01/07/2026 (plaquette Alderan et presse).",
+      "avis": "Aucune part en attente de retrait et peu de dettes (3,16 %) au 30/09/2026. À surveiller : le taux d'occupation baisse et la collecte du trimestre est modeste (9,9 M€)."
+    },
+    "Alta Convictions": {
+      "tauxDistribution": {
+        "valeur": "6,57 % (2025)",
+        "statut": "verifie",
+        "source": "Rapport annuel 2025, Altarea IM",
+        "lien": "https://francescpi.com/scpi-de-rendement/alta-convictions/ra/alta-convictions-rapport-annuel-2025.pdf"
+      },
+      "delaiJouissance": {
+        "valeur": "3 mois",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Altarea IM",
+        "lien": "https://francescpi.com/scpi-de-rendement/alta-convictions/bi/alta-convictions-bulletin-2026-t3.pdf"
+      },
+      "tof": {
+        "valeur": "97 % (T3 2026)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Altarea IM",
+        "lien": "https://francescpi.com/scpi-de-rendement/alta-convictions/bi/alta-convictions-bulletin-2026-t3.pdf"
+      },
+      "alerte": "Prix de part relevé de 308 € à 312 € au 01/12/2026 (pierrepapier.fr et SCPI-Lab, décembre 2026).",
+      "avis": "Taux d'occupation élevé et collecte nette positive (9,4 M€ au T3 2026). À surveiller : SCPI jeune (lancée fin 2023), avec un premier emprunt de 10 M€ mis en place au T3 2026."
+    },
+    "Atream Hôtels": {
+      "tauxDistribution": {
+        "valeur": "5,05 % (2025)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Atream",
+        "lien": "https://francescpi.com/scpi-de-rendement/atream-hotels/bi/atream-hotels-bulletin-2026-t3.pdf"
+      },
+      "delaiJouissance": {
+        "valeur": "3 mois",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Atream",
+        "lien": "https://francescpi.com/scpi-de-rendement/atream-hotels/bi/atream-hotels-bulletin-2026-t3.pdf"
+      },
+      "tof": {
+        "valeur": "100 % (T3 2026)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Atream",
+        "lien": "https://francescpi.com/scpi-de-rendement/atream-hotels/bi/atream-hotels-bulletin-2026-t3.pdf"
+      },
+      "avis": "Patrimoine loué à 100 % et aucune part en attente de retrait au 30/09/2026. À surveiller : un seul secteur (hôtellerie et tourisme) et un endettement de 24,15 %, en hausse sur le trimestre."
+    },
+    "Comète": {
+      "tauxDistribution": {
+        "valeur": "9,00 % (2025)",
+        "statut": "verifie",
+        "source": "Rapport annuel 2025, Alderan",
+        "lien": "https://alderan.fr/wp-content/uploads/2026/04/20260410-Rapport-annuel-2025-Comete-1.pdf"
+      },
+      "delaiJouissance": {
+        "valeur": "5 mois",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Alderan",
+        "lien": "https://francescpi.com/scpi-de-rendement/comete/bi/comete-bulletin-2026-t3.pdf"
+      },
+      "tof": {
+        "valeur": "99,5 % (T3 2026)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Alderan",
+        "lien": "https://francescpi.com/scpi-de-rendement/comete/bi/comete-bulletin-2026-t3.pdf"
+      },
+      "avis": "Patrimoine presque entièrement loué et aucune part en attente de retrait au 30/09/2026. À surveiller : forte collecte à investir (116,5 M€ au T3) et objectif 2026 de 17,50 € par part, soit 7 % du prix, non garanti et inférieur au taux de 2025."
+    },
+    "Corum Eurion": {
+      "tauxDistribution": {
+        "valeur": "5,73 % (2025)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Corum",
+        "lien": "https://francescpi.com/scpi-de-rendement/corum-eurion/bi/corum-eurion-bulletin-2026-t3.pdf"
+      },
+      "delaiJouissance": {
+        "valeur": "5 mois",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Corum",
+        "lien": "https://francescpi.com/scpi-de-rendement/corum-eurion/bi/corum-eurion-bulletin-2026-t3.pdf"
+      },
+      "tof": {
+        "valeur": "99,92 % (T3 2026)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Corum",
+        "lien": "https://francescpi.com/scpi-de-rendement/corum-eurion/bi/corum-eurion-bulletin-2026-t3.pdf"
+      },
+      "avis": "Taux d'occupation très élevé et aucune part en attente de retrait au 30/09/2026. À surveiller : l'objectif annuel de la société de gestion est de 4,5 %, non garanti, sous le taux de 2025."
+    },
+    "Corum Origin": {
+      "tauxDistribution": {
+        "valeur": "6,50 % (2025)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Corum",
+        "lien": "https://francescpi.com/scpi-de-rendement/corum-origin/bi/corum-origin-bulletin-2026-t3.pdf"
+      },
+      "delaiJouissance": {
+        "valeur": "5 mois",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Corum",
+        "lien": "https://francescpi.com/scpi-de-rendement/corum-origin/bi/corum-origin-bulletin-2026-t3.pdf"
+      },
+      "tof": {
+        "valeur": "95,48 % (T3 2026)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Corum",
+        "lien": "https://francescpi.com/scpi-de-rendement/corum-origin/bi/corum-origin-bulletin-2026-t3.pdf"
+      },
+      "avis": "Taux 2025 au-dessus de l'objectif annuel de 6 % (non garanti). À surveiller : une partie du revenu vient de ventes d'immeubles, non récurrentes, et 7,25 % des surfaces sont vacantes au 30/09/2026."
+    },
+    "Épargne Pierre": {
+      "tauxDistribution": {
+        "valeur": "5,28 % (2025)",
+        "statut": "verifie",
+        "source": "Site Atland Voisin, lu le 22/12/2026",
+        "lien": "https://atland-voisin.com/scpi/epargne-pierre/"
+      },
+      "delaiJouissance": {
+        "valeur": "0 mois jusqu'au 31/12/2026",
+        "statut": "a_verifier",
+        "source": "Bulletin T3 2026, Atland Voisin",
+        "lien": "https://francescpi.com/scpi-de-rendement/epargne-pierre/bi/epargne-pierre-bulletin-2026-t3.pdf"
+      },
+      "tof": {
+        "valeur": "94,05 % (T3 2026)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Atland Voisin",
+        "lien": "https://francescpi.com/scpi-de-rendement/epargne-pierre/bi/epargne-pierre-bulletin-2026-t3.pdf"
+      },
+      "alerte": "899 463 parts en attente de retrait au 30/09/2026, contre 63 817 au 30/06/2026, soit environ 638 000 après la division de la part par 10 au 01/07/2026 : hausse d'environ 41 % (bulletins T2 et T3 2026). Jouissance immédiate annoncée jusqu'au 31/12/2026 : suite à confirmer, le site affiche d'autres dates.",
+      "avis": "Grande SCPI diversifiée, avec un endettement limité (10,80 % au 30/09/2026). À surveiller : les parts en attente de retrait augmentent et la collecte nette du trimestre est nulle."
+    },
+    "Épargne Pierre Europe": {
+      "tauxDistribution": {
+        "valeur": "6,75 % brut (2025)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Atland Voisin",
+        "lien": "https://francescpi.com/scpi-de-rendement/epargne-pierre-europe/bi/epargne-pierre-europe-bulletin-2026-t3.pdf"
+      },
+      "delaiJouissance": {
+        "valeur": "5 mois",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Atland Voisin",
+        "lien": "https://francescpi.com/scpi-de-rendement/epargne-pierre-europe/bi/epargne-pierre-europe-bulletin-2026-t3.pdf"
+      },
+      "tof": {
+        "valeur": "99,77 % (T3 2026)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Atland Voisin",
+        "lien": "https://francescpi.com/scpi-de-rendement/epargne-pierre-europe/bi/epargne-pierre-europe-bulletin-2026-t3.pdf"
+      },
+      "alerte": "Part divisée par 10 au 01/07/2026 : prix passé de 200 € à 20 €, avec 10 fois plus de parts, sans effet sur la valeur détenue (bulletin T3 2026).",
+      "avis": "Patrimoine presque entièrement loué, aucune dette et aucune part en attente de retrait au 30/09/2026. À surveiller : forte collecte à investir (60,9 M€ nets au T3) ; le taux 2025 net de fiscalité étrangère est de 5,54 %."
+    },
+    "NCap Régions": {
+      "tauxDistribution": {
+        "valeur": "5,72 % (2025)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Norma Capital",
+        "lien": "https://francescpi.com/scpi-de-rendement/ncap-regions/bi/ncap-regions-bulletin-2026-t3.pdf"
+      },
+      "delaiJouissance": {
+        "valeur": "5 mois",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Norma Capital",
+        "lien": "https://francescpi.com/scpi-de-rendement/ncap-regions/bi/ncap-regions-bulletin-2026-t3.pdf"
+      },
+      "tof": {
+        "valeur": "91,1 % (T3 2026)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Norma Capital",
+        "lien": "https://francescpi.com/scpi-de-rendement/ncap-regions/bi/ncap-regions-bulletin-2026-t3.pdf"
+      },
+      "avis": "Aucune part en attente de retrait au 30/09/2026 et taux d'occupation en légère hausse (90,7 % au T2). À surveiller : dettes et engagements à 27,17 %, contre 20,36 % fin 2025, et vacance encore présente."
+    },
+    "Osmo Énergie": {
+      "tauxDistribution": {
+        "valeur": "7,00 % (2025)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Mata Capital",
+        "lien": "https://francescpi.com/scpi-de-rendement/osmo-energie/bi/osmo-energie-bulletin-2026-t3.pdf"
+      },
+      "delaiJouissance": {
+        "valeur": "5 mois",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Mata Capital",
+        "lien": "https://francescpi.com/scpi-de-rendement/osmo-energie/bi/osmo-energie-bulletin-2026-t3.pdf"
+      },
+      "tof": {
+        "valeur": "100 % (T3 2026)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Mata Capital",
+        "lien": "https://francescpi.com/scpi-de-rendement/osmo-energie/bi/osmo-energie-bulletin-2026-t3.pdf"
+      },
+      "alerte": "Prix de part relevé de 300 € à 306 € au 01/08/2026 (bulletin T3 2026).",
+      "avis": "Patrimoine entièrement loué, sans dette et sans part en attente de retrait au 30/09/2026. À surveiller : SCPI jeune, avec un objectif 2026 de 6 %, non garanti, inférieur au taux de 2025."
+    },
+    "Sofidy Europe Invest": {
+      "tauxDistribution": {
+        "valeur": "5,41 % brut (2025)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Sofidy",
+        "lien": "https://francescpi.com/scpi-de-rendement/sofidy-europe-invest/bi/sofidy-europe-invest-bulletin-2026-t3.pdf"
+      },
+      "delaiJouissance": {
+        "valeur": "3 mois",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Sofidy",
+        "lien": "https://francescpi.com/scpi-de-rendement/sofidy-europe-invest/bi/sofidy-europe-invest-bulletin-2026-t3.pdf"
+      },
+      "tof": {
+        "valeur": "95,31 % (T3 2026)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Sofidy",
+        "lien": "https://francescpi.com/scpi-de-rendement/sofidy-europe-invest/bi/sofidy-europe-invest-bulletin-2026-t3.pdf"
+      },
+      "avis": "Aucune part en attente de retrait au 30/09/2026 et dette entièrement à taux fixe. À surveiller : dette bancaire de 26,5 % du patrimoine, léger recul de l'occupation (départ d'un locataire à Londres) ; le taux 2025 net de fiscalité est de 4,70 %."
+    },
+    "Transitions Europe": {
+      "tauxDistribution": {
+        "valeur": "7,60 % (2025)",
+        "statut": "a_verifier",
+        "source": "Centrale des SCPI, lu le 22/12/2026",
+        "lien": "https://www.centraledesscpi.com/scpi/scpi-transitions-europe"
+      },
+      "delaiJouissance": {
+        "valeur": "5 mois",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Arkéa REIM",
+        "lien": "https://www.arkea-reim.com/upload/docs/application/pdf/2026-10/te_t3-2026.pdf"
+      },
+      "tof": {
+        "valeur": "97,9 % (T3 2026)",
+        "statut": "verifie",
+        "source": "Bulletin T3 2026, Arkéa REIM",
+        "lien": "https://www.arkea-reim.com/upload/docs/application/pdf/2026-10/te_t3-2026.pdf"
+      },
+      "alerte": "Prix de part relevé de 202 € à 204 € au 01/11/2026 (site Arkéa REIM).",
+      "avis": "Taux d'occupation élevé et aucune part en attente de retrait à la date du bulletin T3 2026. À surveiller : forte collecte à investir (116 M€ nets au T3) et occupation en léger recul (99 % au 30/06/2026)."
+    }
+  }
+}
