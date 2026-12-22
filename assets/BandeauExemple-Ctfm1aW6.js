@@ -1,0 +1,1 @@
+import{Jo as e,Ta as t,_a as n}from"./index-CcwPqmQs.js";var r=e();function i({cles:e}){return n(),e.some(e=>t(e)!=null)?null:r.jsxs(`div`,{className:`bandeau-exemple noprint`,role:`status`,children:[r.jsx(`b`,{children:`Exemple`}),` : modifiez les valeurs pour votre client.`]})}export{i as t};
