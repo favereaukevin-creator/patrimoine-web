@@ -2,7 +2,7 @@
 // Réseau d'abord pour la page (une nouvelle version s'affiche dès qu'elle est
 // en ligne), cache d'abord pour les fichiers construits (leur nom change à
 // chaque version).
-const CACHE = 'sillon-mobile-v1'
+const CACHE = 'sillon-mobile-v2'
 
 self.addEventListener('install', () => self.skipWaiting())
 self.addEventListener('activate', e => {
@@ -16,7 +16,8 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const req = e.request
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return
-  if (req.mode === 'navigate') {
+  // Les résultats des agents changent chaque jour : réseau d'abord, copie si hors ligne.
+  if (req.mode === 'navigate' || new URL(req.url).pathname.includes('/donnees/')) {
     e.respondWith(
       fetch(req)
         .then(r => { const copie = r.clone(); caches.open(CACHE).then(c => c.put(req, copie)); return r })
