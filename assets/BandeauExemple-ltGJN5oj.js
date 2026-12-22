@@ -1,0 +1,1 @@
+import{Dt as e,v as t}from"./capaciteEmprunt-CxB6_X9a.js";import{Yt as n}from"./index-CplBCppz.js";var r=e();function i({cles:e}){return n(),e.some(e=>t(e)!=null)?null:(0,r.jsxs)(`div`,{className:`bandeau-exemple noprint`,role:`status`,children:[(0,r.jsx)(`b`,{children:`Exemple`}),` : modifiez les valeurs pour votre client.`]})}export{i as t};
