@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-22",
-  "prepareLe": "2026-12-22T18:20:00Z",
+  "date": "2026-12-23",
+  "prepareLe": "2026-12-23T05:41:02Z",
   "points": [
     {
       "theme": "Fiscalité",
-      "titre": "LMNP : l'amortissement serait plafonné dès 2027",
-      "texte": "Le budget 2027, adopté le 18 décembre 2026, limite l'amortissement en meublé non professionnel à 2,5 % par an et 10 000 € par foyer (1,5 % et 5 000 € pour un meublé de tourisme). Il n'est pas encore promulgué : le Conseil constitutionnel est saisi, et le sort des biens déjà loués avant le 1er octobre 2026 reste discuté. À suivre pour tes clients qui louent en meublé au réel ou qui préparent un achat.",
+      "titre": "Budget 2027 : le Conseil constitutionnel est saisi",
+      "texte": "Six recours ont été déposés le 21 décembre 2026 contre la loi de finances pour 2027, et la date de décision n'est pas encore connue. Selon la presse fiscale, ils visent notamment le plafond d'amortissement en meublé (LMNP) et l'abattement des retraités limité à 1 000 €. Pour tes clients loueurs en meublé ou retraités, présente ces deux règles comme non définitives.",
       "statut": "verifie",
-      "source": "Assemblée nationale, texte adopté n° 413 (version provisoire)",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf"
+      "source": "Conseil constitutionnel, affaire n° 2026-919 DC",
+      "lien": "https://www.conseil-constitutionnel.fr/decisions/affaires-en-instances?id=32246"
     },
     {
       "theme": "Fiscalité",
-      "titre": "Dons d'argent en 2027 : taux unique de 6 %",
-      "texte": "Le texte adopté le 18 décembre 2026 taxe à 6 % les dons d'argent faits en 2027 à un enfant ou petit-enfant majeur, dans la limite de 150 000 € par donateur et de 300 000 € par bénéficiaire. Le don familial exonéré passerait à 70 000 € pour 2027, quel que soit l'âge du donateur. Cela concerne tes clients qui veulent aider leurs enfants, mais attends la promulgation avant de t'appuyer dessus.",
+      "titre": "Assurance vie : de nouvelles conditions à respecter",
+      "texte": "Le budget adopté le 18 décembre 2026, pas encore promulgué, réserve la fiscalité de l'assurance vie aux contrats dont les primes sont versées en argent depuis le 1er octobre 2026, et exclut les unités de compte adossées à des actifs du client ou de ses proches. Pour les décès à partir du 1er juillet 2027, un contrat non conforme serait taxé aux droits de succession. Cela vise surtout tes clients qui ont un fonds dédié ou qui ont apporté des titres.",
       "statut": "verifie",
-      "source": "Assemblée nationale, texte adopté n° 413 (version provisoire)",
+      "source": "Assemblée nationale, texte adopté n° 413, article 16 (version provisoire)",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf"
-    },
-    {
-      "theme": "Fiscalité",
-      "titre": "Retraités : abattement de 10 % limité à 1 000 €",
-      "texte": "Le texte adopté le 18 décembre 2026 plafonne à 1 000 € l'abattement de 10 % sur les pensions de retraite, dès l'impôt sur les revenus 2026. Les retraités dont l'impôt 2025 était trop faible pour être réclamé gardent l'ancienne règle pour cette année. Pour tes clients retraités imposables, le revenu imposable peut monter, sous réserve de la décision du Conseil constitutionnel.",
-      "statut": "verifie",
-      "source": "Assemblée nationale, texte adopté n° 413 (version provisoire)",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf"
-    },
-    {
-      "theme": "Taux",
-      "titre": "La BCE relève ses taux de 0,25 point",
-      "texte": "Décision du 17 décembre 2026 : le taux de dépôt passe à 2,75 % à partir du 23 décembre 2026, et la BCE prévoit 3,1 % d'inflation en 2027. À surveiller pour tes clients qui préparent un crédit immobilier ou qui gardent beaucoup de liquidités.",
-      "statut": "verifie",
-      "source": "Banque de France, communiqué de la BCE",
-      "lien": "https://www.banque-france.fr/system/files/2026-12/communique-de-presse-bce_2026-12-17_Decisions-de-politique-monetaire.pdf"
     },
     {
       "theme": "SCPI",
-      "titre": "Épargne Pierre : versement exceptionnel le 23 décembre",
-      "texte": "Atland Voisin prévoit le 23 décembre 2026 un second versement exceptionnel, égal à un mois de revenu net par part, après celui du 24 novembre. Il est pris sur la prime d'émission, pas sur les loyers. Les revenus deviennent mensuels à partir de janvier 2027 : à expliquer à tes clients qui détiennent des parts, pour qu'ils n'y voient pas une hausse du rendement.",
+      "titre": "Sofidy : Immorente baisse à 300 € la part",
+      "texte": "Depuis le 16 décembre 2026, la part d'Immorente vaut 300 €, soit 11,8 % de moins. Efimmo 1, Sofiboutique et Sofipierre baissent aussi, mais le prix de Sofidy Europe Invest ne change pas. À anticiper avec tes clients qui détiennent de l'Immorente : la valeur de leur épargne baisse.",
       "statut": "verifie",
-      "source": "Atland Voisin",
-      "lien": "https://atland-voisin.com/actualites/epargne-pierre-distributions-exceptionnelles-mensuelles-fin-2026/"
+      "source": "Sofidy",
+      "lien": "https://www.sofidy.com/actualites/valorisations-scpi-sofidy-decembre-2026/"
+    },
+    {
+      "theme": "SCPI",
+      "titre": "NCap Régions : Norma Capital pourrait être rachetée",
+      "texte": "Le 16 décembre 2026, Praemia REIM a annoncé négocier en exclusivité le rachat de Norma Capital, qui gère NCap Régions. L'opération est attendue au printemps 2027, sous réserve des autorisations, et aucune fusion de SCPI n'est prévue. Pour tes clients associés de NCap Régions, rien ne change à ce stade.",
+      "statut": "a_verifier",
+      "source": "MeilleureSCPI.com",
+      "lien": "https://www.meilleurescpi.com/actualites/praemia-reim-et-norma-capital-entrent-en-negociations-exclusives/"
+    },
+    {
+      "theme": "Taux",
+      "titre": "Livret A : 2,50 à 2,60 % attendus au 1er février 2027",
+      "texte": "D'après une estimation du 14 décembre 2026, le Livret A passerait de 1,70 % à 2,50 ou 2,60 %, et le LEP de 2,50 % à au moins 3,10 %. Ce n'est pas officiel : l'inflation de décembre manque encore au calcul. Utile pour tes clients qui comparent leur épargne de précaution à d'autres placements.",
+      "statut": "a_verifier",
+      "source": "Meilleurtaux Placement",
+      "lien": "https://placement.meilleurtaux.com/livret-epargne/actualites/2026-decembre/livret-a-le-taux-pourrait-remonter-a-2-60-en-2027.html"
     }
   ]
 }
