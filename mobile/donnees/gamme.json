@@ -32,10 +32,10 @@
         "lien": "https://francescpi.com/scpi-de-rendement/alta-convictions/ra/alta-convictions-rapport-annuel-2025.pdf"
       },
       "delaiJouissance": {
-        "valeur": "3 mois",
+        "valeur": "4 mois",
         "statut": "verifie",
-        "source": "Bulletin T3 2026, Altarea IM",
-        "lien": "https://francescpi.com/scpi-de-rendement/alta-convictions/bi/alta-convictions-bulletin-2026-t3.pdf"
+        "source": "Site d'Altarea IM, page Alta Convictions",
+        "lien": "https://altarea-im.com/nos-produits/alta-convictions/"
       },
       "tof": {
         "valeur": "97 % (T3 2026)",
