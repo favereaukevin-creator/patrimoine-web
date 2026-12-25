@@ -1,38 +1,30 @@
 {
-  "date": "2026-12-24",
-  "prepareLe": "2026-12-24T05:40:59Z",
+  "date": "2026-12-25",
+  "prepareLe": "2026-12-25T05:40:50Z",
   "points": [
     {
-      "theme": "Réglementation",
-      "titre": "Budget 2027 : toujours pas de décision",
-      "texte": "Au 23 décembre 2026, le Conseil constitutionnel n'avait pas encore statué sur le budget de l'État, visé par un nouveau recours ce jour-là. Le budget de la Sécurité sociale est lui aussi contesté, par quatre recours. Pour tes clients concernés par le meublé, les dons, l'assurance vie ou la retraite, parle encore de règles à confirmer.",
-      "statut": "verifie",
-      "source": "Conseil constitutionnel, affaires en instance (2026-918 DC et 2026-919 DC)",
-      "lien": "https://www.conseil-constitutionnel.fr/decisions/affaires-en-instances?id=32246"
-    },
-    {
       "theme": "Fiscalité",
-      "titre": "PER : les plafonds des indépendants montent en 2027",
-      "texte": "Le plafond annuel de la Sécurité sociale passe de 48 060 € à 48 900 € au 1er janvier 2027 (chiffre officiel). D'après un article du 28 octobre 2026, un indépendant pourra déduire de 4 890 € à 90 465 € de versements PER en 2027, selon son bénéfice. Pour tes clients salariés, le calcul 2027 reste basé sur le plafond 2026 : de 4 806 € à 38 448 €.",
+      "titre": "Indemnités de départ : exonération limitée à 48 060 €",
+      "texte": "Le budget adopté le 18 décembre 2026 limite à 48 060 € l'exonération d'impôt sur le revenu des indemnités de licenciement ou de rupture conventionnelle, y compris pour celles touchées en 2026. Ce n'est pas définitif : le texte n'est pas promulgué et des sénateurs contestent cet effet sur 2026 devant le Conseil constitutionnel. Pour tes clients partis de leur entreprise cette année avec une grosse indemnité, l'impôt à payer en 2027 peut nettement monter.",
       "statut": "a_verifier",
-      "source": "Tout sur mes finances",
-      "lien": "https://www.toutsurmesfinances.com/actualites/a/per-les-independants-vont-pouvoir-deduire-plus-de-90-000-euros-en-2027"
+      "source": "Recours de sénateurs du 21 décembre 2026, publié par le Conseil constitutionnel",
+      "lien": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinesen-2.pdf"
     },
     {
       "theme": "Taux",
-      "titre": "Crédit immobilier : 3,37 % en moyenne en octobre",
-      "texte": "Selon la Banque de France (publication du 7 décembre 2026), le taux moyen des nouveaux crédits immobiliers est de 3,37 % en octobre, contre 3,32 % en septembre, hors assurance et frais. La durée moyenne est de 22 ans et 8 mois. Ces chiffres datent d'avant la hausse de la BCE du 17 décembre : pour tes clients qui préparent un achat, demande un taux à jour.",
-      "statut": "verifie",
-      "source": "Banque de France",
-      "lien": "https://www.banque-france.fr/fr/statistiques/credit/credits-aux-particuliers-2026-10"
+      "titre": "Taux d'usure : 5,53 % annoncés au 1er janvier",
+      "texte": "D'après un article du 24 décembre 2026, le taux maximal d'un crédit immobilier à taux fixe de 20 ans et plus passerait de 5,40 % à 5,53 % au 1er janvier 2027. La Banque de France doit publier ses chiffres le 31 décembre : attends-les avant de t'appuyer dessus. Cela peut aider tes clients dont le dossier bloque de peu, une fois l'assurance et les frais comptés dans le taux.",
+      "statut": "a_verifier",
+      "source": "Creditnews",
+      "lien": "https://www.creditnews.fr/taux-dusure-au-1er-janvier-2027-pourquoi-cette-hausse-pourrait-faciliter-certains-credits-immobiliers-et-rachats-de-credits/"
     },
     {
       "theme": "SCPI",
-      "titre": "Alta Convictions : la part est à 312 €",
-      "texte": "Depuis le 1er décembre 2026, la part d'Alta Convictions vaut 312 €, contre 308 € avant, soit 1,3 % de plus. Pour tes clients qui souscrivent, vérifie que la simulation et le bulletin utilisent bien le nouveau prix.",
-      "statut": "verifie",
-      "source": "Altarea Investment Managers",
-      "lien": "https://altarea-im.com/nos-produits/alta-convictions/"
+      "titre": "Eurovalys : la part baisse à 41 €",
+      "texte": "Selon la presse, la part d'Eurovalys (Advenis REIM) est passée de 48 € à 41 € le 22 décembre 2026, soit 14,6 % de moins. L'article met en cause l'immobilier allemand et signale 22 105 parts en attente de retrait fin septembre. À anticiper avec tes clients qui en détiennent : la valeur de leur épargne baisse et une revente peut prendre du temps.",
+      "statut": "a_verifier",
+      "source": "Idéal Investisseur",
+      "lien": "https://www.ideal-investisseur.fr/placements/scpi-eurovalys-le-prix-de-la-part-chute-de-146-les-demandes-de-retrait-saccumulent-34323.html"
     }
   ]
 }
