@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-25",
-  "prepareLe": "2026-12-25T05:40:50Z",
+  "date": "2026-12-26",
+  "prepareLe": "2026-12-26T05:40:24Z",
   "points": [
     {
-      "theme": "Fiscalité",
-      "titre": "Indemnités de départ : exonération limitée à 48 060 €",
-      "texte": "Le budget adopté le 18 décembre 2026 limite à 48 060 € l'exonération d'impôt sur le revenu des indemnités de licenciement ou de rupture conventionnelle, y compris pour celles touchées en 2026. Ce n'est pas définitif : le texte n'est pas promulgué et des sénateurs contestent cet effet sur 2026 devant le Conseil constitutionnel. Pour tes clients partis de leur entreprise cette année avec une grosse indemnité, l'impôt à payer en 2027 peut nettement monter.",
-      "statut": "a_verifier",
-      "source": "Recours de sénateurs du 21 décembre 2026, publié par le Conseil constitutionnel",
-      "lien": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinesen-2.pdf"
-    },
-    {
       "theme": "Taux",
-      "titre": "Taux d'usure : 5,53 % annoncés au 1er janvier",
-      "texte": "D'après un article du 24 décembre 2026, le taux maximal d'un crédit immobilier à taux fixe de 20 ans et plus passerait de 5,40 % à 5,53 % au 1er janvier 2027. La Banque de France doit publier ses chiffres le 31 décembre : attends-les avant de t'appuyer dessus. Cela peut aider tes clients dont le dossier bloque de peu, une fois l'assurance et les frais comptés dans le taux.",
+      "titre": "PEL : 2,50 % pour les plans ouverts dès janvier",
+      "texte": "Un arrêté du 18 décembre 2026, paru au Journal officiel du 24 décembre, fixe à 2,50 % brut le taux des PEL ouverts à partir du 1er janvier 2027, contre 2 % pour ceux ouverts en 2026. Le prêt lié à ces nouveaux plans serait à 3,70 %, et les PEL déjà ouverts gardent leur taux. Si un de tes clients veut ouvrir un PEL ces jours-ci, la date d'ouverture compte : le taux est fixé pour toute la durée du plan.",
       "statut": "a_verifier",
-      "source": "Creditnews",
-      "lien": "https://www.creditnews.fr/taux-dusure-au-1er-janvier-2027-pourquoi-cette-hausse-pourrait-faciliter-certains-credits-immobiliers-et-rachats-de-credits/"
+      "source": "MoneyVox, qui cite l'arrêté",
+      "lien": "https://www.moneyvox.fr/placement/actualites/111887/plan-epargne-logement-c-est-officiel-le-taux-du-pel-remonte-a-2-50-au-1er-janvier-2027"
     },
     {
-      "theme": "SCPI",
-      "titre": "Eurovalys : la part baisse à 41 €",
-      "texte": "Selon la presse, la part d'Eurovalys (Advenis REIM) est passée de 48 € à 41 € le 22 décembre 2026, soit 14,6 % de moins. L'article met en cause l'immobilier allemand et signale 22 105 parts en attente de retrait fin septembre. À anticiper avec tes clients qui en détiennent : la valeur de leur épargne baisse et une revente peut prendre du temps.",
-      "statut": "a_verifier",
-      "source": "Idéal Investisseur",
-      "lien": "https://www.ideal-investisseur.fr/placements/scpi-eurovalys-le-prix-de-la-part-chute-de-146-les-demandes-de-retrait-saccumulent-34323.html"
+      "theme": "Réglementation",
+      "titre": "Épargne salariale : bientôt 7 500 € à débloquer",
+      "texte": "Le Parlement a voté le 17 décembre 2026 un déblocage exceptionnel de l'épargne salariale, jusqu'à 7 500 € nets de prélèvements sociaux, pour acheter des biens ou des services. Il vise la participation et l'intéressement placés avant le 1er janvier 2027, hors PER, avec un an pour en faire la demande. Je n'ai pas trouvé trace de sa promulgation : tes clients salariés qui ont un PEE ne peuvent donc pas encore en profiter.",
+      "statut": "verifie",
+      "source": "Sénat, texte de la commission mixte paritaire",
+      "lien": "https://www.senat.fr/petite-loi-ameli/2026-2027/250.html"
+    },
+    {
+      "theme": "Réglementation",
+      "titre": "Cumul emploi-retraite : nouvelles règles au 1er janvier",
+      "texte": "Les décrets du 2 novembre 2026 s'appliquent aux personnes dont la première pension débute à partir du 1er janvier 2027. Entre l'âge légal et 67 ans, la pension baisse de la moitié des revenus d'activité qui dépassent 7 000 € brut par an ; dès 67 ans, le cumul est sans limite. À intégrer dans tes bilans retraite, surtout pour les indépendants qui comptent garder une activité ; ceux déjà retraités avant cette date gardent les anciennes règles.",
+      "statut": "verifie",
+      "source": "Service-public.gouv.fr",
+      "lien": "https://www.service-public.gouv.fr/particuliers/actualites/A18914"
     }
   ]
 }
