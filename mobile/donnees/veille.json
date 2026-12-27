@@ -1,30 +1,38 @@
 {
-  "date": "2026-12-26",
-  "prepareLe": "2026-12-26T05:40:24Z",
+  "date": "2026-12-27",
+  "prepareLe": "2026-12-27T05:40:27Z",
   "points": [
     {
-      "theme": "Taux",
-      "titre": "PEL : 2,50 % pour les plans ouverts dès janvier",
-      "texte": "Un arrêté du 18 décembre 2026, paru au Journal officiel du 24 décembre, fixe à 2,50 % brut le taux des PEL ouverts à partir du 1er janvier 2027, contre 2 % pour ceux ouverts en 2026. Le prêt lié à ces nouveaux plans serait à 3,70 %, et les PEL déjà ouverts gardent leur taux. Si un de tes clients veut ouvrir un PEL ces jours-ci, la date d'ouverture compte : le taux est fixé pour toute la durée du plan.",
+      "theme": "Fiscalité",
+      "titre": "Assurance vie : l'abattement reste à 152 500 €",
+      "texte": "Le Sénat avait voté une baisse à 100 000 € par bénéficiaire, mais elle n'a pas été reprise dans le budget adopté le 18 décembre 2026, selon une analyse parue ce jour-là. L'abattement sur les capitaux décès, pour les primes versées avant 70 ans, resterait donc à 152 500 €. Cela peut rassurer tes clients qui préparent leur transmission et qui ont entendu parler de cette baisse.",
       "statut": "a_verifier",
-      "source": "MoneyVox, qui cite l'arrêté",
-      "lien": "https://www.moneyvox.fr/placement/actualites/111887/plan-epargne-logement-c-est-officiel-le-taux-du-pel-remonte-a-2-50-au-1er-janvier-2027"
+      "source": "Club Patrimoine",
+      "lien": "https://www.clubpatrimoine.com/contenus/loi-finances-fiscalite-du-patrimoine"
+    },
+    {
+      "theme": "Fiscalité",
+      "titre": "Apport-cession : donner les titres devient plus risqué",
+      "texte": "Pour les apports de titres à une holding faits à partir du 1er janvier 2027, le budget adopté le 18 décembre 2026 peut mettre fin au report d'imposition lors d'une donation. Cela vise les titres apportés puis revendus entre 3 et 8 ans après l'apport, sans réinvestissement suffisant. Pour tes clients chefs d'entreprise qui préparent une vente et une donation, la date d'apport compte ; le texte attend encore le Conseil constitutionnel, et les articles que j'ai lus divergent sur la part à réinvestir.",
+      "statut": "a_verifier",
+      "source": "Cyril Jarnias, analyse mise à jour le 25 décembre",
+      "lien": "https://www.cyriljarnias.fr/fiche-apport-cession-2027/"
     },
     {
       "theme": "Réglementation",
-      "titre": "Épargne salariale : bientôt 7 500 € à débloquer",
-      "texte": "Le Parlement a voté le 17 décembre 2026 un déblocage exceptionnel de l'épargne salariale, jusqu'à 7 500 € nets de prélèvements sociaux, pour acheter des biens ou des services. Il vise la participation et l'intéressement placés avant le 1er janvier 2027, hors PER, avec un an pour en faire la demande. Je n'ai pas trouvé trace de sa promulgation : tes clients salariés qui ont un PEE ne peuvent donc pas encore en profiter.",
-      "statut": "verifie",
-      "source": "Sénat, texte de la commission mixte paritaire",
-      "lien": "https://www.senat.fr/petite-loi-ameli/2026-2027/250.html"
+      "titre": "Retraites de base : +1,8 % au 1er janvier",
+      "texte": "Selon un article mis à jour le 18 décembre 2026, les pensions de base augmentent de 1,8 % au 1er janvier 2027 ; je n'ai pas trouvé le texte officiel qui fixe ce taux. La Cnav verse la pension de janvier le 9 février : la hausse ne se verra donc qu'à cette date. Pour tes clients retraités, pense à mettre à jour leurs revenus dans les bilans 2027.",
+      "statut": "a_verifier",
+      "source": "MoneyVox",
+      "lien": "https://www.moneyvox.fr/retraite/actualites/111782/retraites-c-est-officiel-les-pensions-de-base-augmentent-de-1-8-au-1er-janvier-2027"
     },
     {
-      "theme": "Réglementation",
-      "titre": "Cumul emploi-retraite : nouvelles règles au 1er janvier",
-      "texte": "Les décrets du 2 novembre 2026 s'appliquent aux personnes dont la première pension débute à partir du 1er janvier 2027. Entre l'âge légal et 67 ans, la pension baisse de la moitié des revenus d'activité qui dépassent 7 000 € brut par an ; dès 67 ans, le cumul est sans limite. À intégrer dans tes bilans retraite, surtout pour les indépendants qui comptent garder une activité ; ceux déjà retraités avant cette date gardent les anciennes règles.",
-      "statut": "verifie",
-      "source": "Service-public.gouv.fr",
-      "lien": "https://www.service-public.gouv.fr/particuliers/actualites/A18914"
+      "theme": "Taux",
+      "titre": "Fonds en euros : les taux 2026 commencent à tomber",
+      "texte": "La MACSF a annoncé 3,40 % pour 2026 le 18 décembre, soit 0,25 point de plus qu'en 2025. D'après un article mis à jour le 23 décembre, la moyenne du marché est attendue vers 2,8 à 2,9 %, contre 2,63 % en 2025. Suravenir, Spirica et Generali publient d'habitude vers le 20 janvier : pour tes clients qui ont un fonds en euros, attends le taux de leur propre contrat.",
+      "statut": "a_verifier",
+      "source": "MoneyVox",
+      "lien": "https://www.moneyvox.fr/assurance-vie/actualites/111793/taux-2026-premiers-rendements-et-calendrier-ce-qui-vous-attend"
     }
   ]
 }
