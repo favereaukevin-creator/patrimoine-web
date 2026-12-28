@@ -1,38 +1,46 @@
 {
-  "date": "2026-12-27",
-  "prepareLe": "2026-12-27T05:40:27Z",
+  "date": "2026-12-28",
+  "prepareLe": "2026-12-28T05:41:15Z",
   "points": [
     {
       "theme": "Fiscalité",
-      "titre": "Assurance vie : l'abattement reste à 152 500 €",
-      "texte": "Le Sénat avait voté une baisse à 100 000 € par bénéficiaire, mais elle n'a pas été reprise dans le budget adopté le 18 décembre 2026, selon une analyse parue ce jour-là. L'abattement sur les capitaux décès, pour les primes versées avant 70 ans, resterait donc à 152 500 €. Cela peut rassurer tes clients qui préparent leur transmission et qui ont entendu parler de cette baisse.",
-      "statut": "a_verifier",
-      "source": "Club Patrimoine",
-      "lien": "https://www.clubpatrimoine.com/contenus/loi-finances-fiscalite-du-patrimoine"
+      "titre": "Dons d'argent : 70 000 € exonérés en 2027",
+      "texte": "Le budget adopté le 18 décembre 2026 porte à 70 000 € l'exonération des dons familiaux d'argent faits en 2027, quel que soit l'âge du donateur, à un proche majeur ou émancipé. D'autres dons d'argent seraient taxés à 6 %, jusqu'à 150 000 € par donateur et 300 000 € par bénéficiaire. Pour tes clients qui veulent aider un enfant ou un petit-enfant, attention : le texte n'est pas promulgué et le Conseil constitutionnel n'avait pas encore statué le 27 décembre au matin.",
+      "statut": "verifie",
+      "source": "Assemblée nationale, texte adopté provisoire (article 9)",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf"
     },
     {
       "theme": "Fiscalité",
-      "titre": "Apport-cession : donner les titres devient plus risqué",
-      "texte": "Pour les apports de titres à une holding faits à partir du 1er janvier 2027, le budget adopté le 18 décembre 2026 peut mettre fin au report d'imposition lors d'une donation. Cela vise les titres apportés puis revendus entre 3 et 8 ans après l'apport, sans réinvestissement suffisant. Pour tes clients chefs d'entreprise qui préparent une vente et une donation, la date d'apport compte ; le texte attend encore le Conseil constitutionnel, et les articles que j'ai lus divergent sur la part à réinvestir.",
-      "statut": "a_verifier",
-      "source": "Cyril Jarnias, analyse mise à jour le 25 décembre",
-      "lien": "https://www.cyriljarnias.fr/fiche-apport-cession-2027/"
+      "titre": "Crédits d'impôt : avance de 60 % mi-janvier",
+      "texte": "Les impôts versent mi-janvier 2027 une avance de 60 % sur certains avantages fiscaux déclarés au printemps 2026 : Pinel, dons, emploi à domicile, garde d'enfants. Le solde arrive à l'été. Préviens tes clients dont ces dépenses ont baissé en 2026 qu'ils peuvent devoir en rendre une partie, et ceux qui ont commencé en 2026 qu'ils n'auront pas d'avance avant janvier 2028.",
+      "statut": "verifie",
+      "source": "impots.gouv.fr",
+      "lien": "https://www.impots.gouv.fr/particulier/questions/jai-obtenu-des-reductions-et-credits-dimpot-suis-je-concerne-par-le-versement"
     },
     {
       "theme": "Réglementation",
-      "titre": "Retraites de base : +1,8 % au 1er janvier",
-      "texte": "Selon un article mis à jour le 18 décembre 2026, les pensions de base augmentent de 1,8 % au 1er janvier 2027 ; je n'ai pas trouvé le texte officiel qui fixe ce taux. La Cnav verse la pension de janvier le 9 février : la hausse ne se verra donc qu'à cette date. Pour tes clients retraités, pense à mettre à jour leurs revenus dans les bilans 2027.",
+      "titre": "DPE : le calcul change au 1er janvier",
+      "texte": "Un arrêté du 19 août 2026 baisse de 1,9 à 1,7 le coefficient de l'électricité dans le DPE à partir du 1er janvier 2027. Selon un article du 1er septembre, les DPE en cours restent valables et une attestation gratuite de nouvelle étiquette se télécharge sur le site de l'Ademe. Pour tes clients bailleurs chauffés à l'électrique, regarde la nouvelle étiquette avant de chiffrer des travaux ou une vente.",
       "statut": "a_verifier",
-      "source": "MoneyVox",
-      "lien": "https://www.moneyvox.fr/retraite/actualites/111782/retraites-c-est-officiel-les-pensions-de-base-augmentent-de-1-8-au-1er-janvier-2027"
+      "source": "Localtis, Banque des Territoires",
+      "lien": "https://localtis.banquedesterritoires.fr/bibliotheque-des-actualites/renovation-energetique-les-grands-changements-du-dpe-et-de-maprimerenov-parus-cet-ete"
     },
     {
       "theme": "Taux",
-      "titre": "Fonds en euros : les taux 2026 commencent à tomber",
-      "texte": "La MACSF a annoncé 3,40 % pour 2026 le 18 décembre, soit 0,25 point de plus qu'en 2025. D'après un article mis à jour le 23 décembre, la moyenne du marché est attendue vers 2,8 à 2,9 %, contre 2,63 % en 2025. Suravenir, Spirica et Generali publient d'habitude vers le 20 janvier : pour tes clients qui ont un fonds en euros, attends le taux de leur propre contrat.",
+      "titre": "Crédit immobilier : 3,80 % sur 20 ans en décembre",
+      "texte": "Selon le courtier Meilleurtaux (8 décembre 2026), le taux moyen négocié atteint 3,80 % sur 20 ans et 3,90 % sur 25 ans, hors assurance, soit 0,10 point de plus qu'en novembre. L'OAT 10 ans était à 4,69 % le 2 décembre. Pour tes clients qui achètent à crédit, refais les simulations avec un taux récent : ces offres ne tiendraient que 5 à 7 jours.",
       "statut": "a_verifier",
-      "source": "MoneyVox",
-      "lien": "https://www.moneyvox.fr/assurance-vie/actualites/111793/taux-2026-premiers-rendements-et-calendrier-ce-qui-vous-attend"
+      "source": "Meilleurtaux",
+      "lien": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-montent-encore-en-decembre.html"
+    },
+    {
+      "theme": "SCPI",
+      "titre": "Transitions Europe : un hôtel en Espagne",
+      "texte": "Arkéa REIM a annoncé le 21 décembre 2026 l'achat d'un hôtel 4 étoiles d'environ 90 chambres à Gijón, loué à B&B Hotels avec un bail ferme de 15 ans. La SCPI compte désormais 70 immeubles et a investi 440 millions d'euros en 2026 ; le prix et le rendement de l'achat ne sont pas donnés. Une information à partager avec tes clients associés lors du suivi.",
+      "statut": "a_verifier",
+      "source": "MeilleureSCPI.com",
+      "lien": "https://www.meilleurescpi.com/actualites/scpi-transitions-europe-un-hotel-en-espagne-pour-son-70e-actif/"
     }
   ]
 }
