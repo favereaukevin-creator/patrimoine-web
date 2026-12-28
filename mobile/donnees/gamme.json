@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "prepareLe": "2026-12-22T18:21:01Z",
+  "date": "2026-12-28",
+  "prepareLe": "2026-12-28T06:06:51Z",
   "scpi": {
     "ActivImmo": {
       "tauxDistribution": {
@@ -43,7 +43,7 @@
         "source": "Bulletin T3 2026, Altarea IM",
         "lien": "https://francescpi.com/scpi-de-rendement/alta-convictions/bi/alta-convictions-bulletin-2026-t3.pdf"
       },
-      "alerte": "Prix de part relevé de 308 € à 312 € au 01/12/2026 (pierrepapier.fr et SCPI-Lab, décembre 2026).",
+      "alerte": "Prix de part relevé de 308 € à 312 € au 01/12/2026 (site d'Altarea IM pour le nouveau prix, SCPI-Lab pour la date).",
       "avis": "Taux d'occupation élevé et collecte nette positive (9,4 M€ au T3 2026). À surveiller : SCPI jeune (lancée fin 2023), avec un premier emprunt de 10 M€ mis en place au T3 2026."
     },
     "Atream Hôtels": {
@@ -134,11 +134,11 @@
       "tauxDistribution": {
         "valeur": "5,28 % (2025)",
         "statut": "verifie",
-        "source": "Site Atland Voisin, lu le 22/12/2026",
+        "source": "Site Atland Voisin, lu le 28/12/2026",
         "lien": "https://atland-voisin.com/scpi/epargne-pierre/"
       },
       "delaiJouissance": {
-        "valeur": "0 mois jusqu'au 31/12/2026",
+        "valeur": "0 mois jusqu'au 31/12/2026, puis 5 mois à confirmer",
         "statut": "a_verifier",
         "source": "Bulletin T3 2026, Atland Voisin",
         "lien": "https://francescpi.com/scpi-de-rendement/epargne-pierre/bi/epargne-pierre-bulletin-2026-t3.pdf"
@@ -149,8 +149,8 @@
         "source": "Bulletin T3 2026, Atland Voisin",
         "lien": "https://francescpi.com/scpi-de-rendement/epargne-pierre/bi/epargne-pierre-bulletin-2026-t3.pdf"
       },
-      "alerte": "899 463 parts en attente de retrait au 30/09/2026, contre 63 817 au 30/06/2026, soit environ 638 000 après la division de la part par 10 au 01/07/2026 : hausse d'environ 41 % (bulletins T2 et T3 2026). Jouissance immédiate annoncée jusqu'au 31/12/2026 : suite à confirmer, le site affiche d'autres dates.",
-      "avis": "Grande SCPI diversifiée, avec un endettement limité (10,80 % au 30/09/2026). À surveiller : les parts en attente de retrait augmentent et la collecte nette du trimestre est nulle."
+      "alerte": "899 463 parts en attente de retrait au 30/09/2026, contre 63 817 au 30/06/2026, soit environ 638 000 après la division de la part par 10 au 01/07/2026 : hausse d'environ 41 % (bulletins T2 et T3 2026). La jouissance immédiate s'arrête au 31/12/2026 selon le bulletin T3 ; le site Atland Voisin, lu le 28/12/2026, affiche aussi une suppression du délai du 1er février au 30 juin 2027 : à confirmer avant toute souscription.",
+      "avis": "Grande SCPI diversifiée, avec un endettement limité (10,80 % au 30/09/2026) et des revenus versés chaque mois à partir de janvier 2027. À surveiller : parts en attente en hausse, collecte nette nulle au T3, et deux distributions exceptionnelles annoncées fin 2026 prélevées sur la prime d'émission, pas sur les loyers."
     },
     "Épargne Pierre Europe": {
       "tauxDistribution": {
@@ -193,6 +193,7 @@
         "source": "Bulletin T3 2026, Norma Capital",
         "lien": "https://francescpi.com/scpi-de-rendement/ncap-regions/bi/ncap-regions-bulletin-2026-t3.pdf"
       },
+      "alerte": "Projet de changement d'actionnaire : Praemia REIM et Norma Capital, la société de gestion, ont annoncé le 16/12/2026 des négociations exclusives en vue d'un rachat, attendu au printemps 2027. Rien n'est signé et aucune fusion de SCPI n'est prévue (MeilleureSCPI et Centrale des SCPI, décembre 2026).",
       "avis": "Aucune part en attente de retrait au 30/09/2026 et taux d'occupation en légère hausse (90,7 % au T2). À surveiller : dettes et engagements à 27,17 %, contre 20,36 % fin 2025, et vacance encore présente."
     },
     "Osmo Énergie": {
@@ -240,10 +241,10 @@
     },
     "Transitions Europe": {
       "tauxDistribution": {
-        "valeur": "7,60 % (2025)",
-        "statut": "a_verifier",
-        "source": "Centrale des SCPI, lu le 22/12/2026",
-        "lien": "https://www.centraledesscpi.com/scpi/scpi-transitions-europe"
+        "valeur": "7,60 % brut (2025)",
+        "statut": "verifie",
+        "source": "Bulletin T1 2026, Arkéa REIM",
+        "lien": "https://www.arkea-reim.com/upload/docs/application/pdf/2026-04/te_t1-2026.pdf"
       },
       "delaiJouissance": {
         "valeur": "5 mois",
@@ -258,7 +259,7 @@
         "lien": "https://www.arkea-reim.com/upload/docs/application/pdf/2026-10/te_t3-2026.pdf"
       },
       "alerte": "Prix de part relevé de 202 € à 204 € au 01/11/2026 (site Arkéa REIM).",
-      "avis": "Taux d'occupation élevé et aucune part en attente de retrait à la date du bulletin T3 2026. À surveiller : forte collecte à investir (116 M€ nets au T3) et occupation en léger recul (99 % au 30/06/2026)."
+      "avis": "Taux d'occupation élevé et aucune part en attente de retrait à la date du bulletin T3 2026. À surveiller : forte collecte à investir (116 M€ nets au T3), occupation en léger recul (99 % au 30/06/2026) ; le taux 2025 net de fiscalité étrangère est de 6,08 %."
     }
   }
 }
