@@ -52,12 +52,21 @@ export function controler(d, ancien) {
       if (!Array.isArray(l) || l.length < 2 || l.length > 6) dire("l'exemple doit avoir 2 à 6 lignes")
       else l.forEach(x => { court(x?.label, 60, 'libellé'); court(x?.valeur, 24, 'valeur') })
     }
-    court(f?.quiz?.q, 220, 'question'); court(f?.quiz?.pourquoi, 320, 'explication')
-    const c = f?.quiz?.choix
-    if (!Array.isArray(c) || c.length < 3 || c.length > 4 || new Set(c).size !== c.length) dire('le quiz doit avoir 3 ou 4 choix différents')
-    else c.forEach(x => court(x, 110, 'choix'))
-    // Les mauvaises réponses du quiz peuvent contenir une promesse : elles sont là pour être écartées.
-    const lu = JSON.stringify({ ...f, attention: '', quiz: { q: f?.quiz?.q, pourquoi: f?.quiz?.pourquoi } })
+    if (f?.maj !== undefined) {
+      court(f.maj?.texte, 260, 'mise à jour')
+      if (!jourValide(f.maj?.date) || f.maj.date < f.date || f.maj.date > f.reluLe) dire('date de mise à jour incohérente')
+    }
+    if (!Array.isArray(f?.questions) || f.questions.length !== 3) dire('il faut exactement 3 questions')
+    else for (const q of f.questions) {
+      court(q?.q, 220, 'question'); court(q?.pourquoi, 320, 'explication')
+      const c = q?.choix
+      if (!Array.isArray(c) || c.length < 3 || c.length > 4 || new Set(c).size !== c.length) dire('une question doit avoir 3 ou 4 choix différents')
+      else c.forEach(x => court(x, 110, 'choix'))
+    }
+    const mots = [f?.essentiel, ...(Array.isArray(f?.points) ? f.points.map(p => p?.texte) : []), f?.exemple?.note, f?.aDire, f?.attention].join(' ').split(/\s+/).length
+    if (mots > 420) dire(`trop longue (${mots} mots) : la lecture doit tenir en 2 minutes`)
+    // Les mauvaises réponses peuvent contenir une promesse : elles sont là pour être écartées.
+    const lu = JSON.stringify({ ...f, attention: '', questions: Array.isArray(f?.questions) ? f.questions.map(q => [q?.q, q?.pourquoi]) : [] })
     for (const r of INTERDITS) if (r.test(lu)) dire(`formule interdite : ${lu.match(r)[0]}`)
     if (/<[a-z/!]/i.test(JSON.stringify(f))) dire('balise HTML')
   }
