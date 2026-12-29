@@ -1,46 +1,38 @@
 {
-  "date": "2026-12-28",
-  "prepareLe": "2026-12-28T05:41:15Z",
+  "date": "2026-12-29",
+  "prepareLe": "2026-12-29T05:40:48Z",
   "points": [
     {
       "theme": "Fiscalité",
-      "titre": "Dons d'argent : 70 000 € exonérés en 2027",
-      "texte": "Le budget adopté le 18 décembre 2026 porte à 70 000 € l'exonération des dons familiaux d'argent faits en 2027, quel que soit l'âge du donateur, à un proche majeur ou émancipé. D'autres dons d'argent seraient taxés à 6 %, jusqu'à 150 000 € par donateur et 300 000 € par bénéficiaire. Pour tes clients qui veulent aider un enfant ou un petit-enfant, attention : le texte n'est pas promulgué et le Conseil constitutionnel n'avait pas encore statué le 27 décembre au matin.",
+      "titre": "Don pour un logement : fin le 31 décembre",
+      "texte": "L'exonération des dons d'argent destinés à l'achat d'un logement neuf ou à la rénovation énergétique de la résidence principale s'arrête le 31 décembre 2026. Elle va jusqu'à 100 000 € par donateur (parent, grand-parent, arrière-grand-parent, ou oncle et tante sans enfant) et 300 000 € par projet, avec une somme à utiliser dans les six mois environ et cinq ans de résidence principale ou de location. À rappeler tout de suite à tes clients qui aident un proche sur un projet déjà lancé : je n'ai pas trouvé de prolongation annoncée.",
       "statut": "verifie",
-      "source": "Assemblée nationale, texte adopté provisoire (article 9)",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf"
+      "source": "Service-Public.gouv.fr",
+      "lien": "https://www.service-public.gouv.fr/particuliers/actualites/A18081?lang=en"
     },
     {
       "theme": "Fiscalité",
-      "titre": "Crédits d'impôt : avance de 60 % mi-janvier",
-      "texte": "Les impôts versent mi-janvier 2027 une avance de 60 % sur certains avantages fiscaux déclarés au printemps 2026 : Pinel, dons, emploi à domicile, garde d'enfants. Le solde arrive à l'été. Préviens tes clients dont ces dépenses ont baissé en 2026 qu'ils peuvent devoir en rendre une partie, et ceux qui ont commencé en 2026 qu'ils n'auront pas d'avance avant janvier 2028.",
-      "statut": "verifie",
-      "source": "impots.gouv.fr",
-      "lien": "https://www.impots.gouv.fr/particulier/questions/jai-obtenu-des-reductions-et-credits-dimpot-suis-je-concerne-par-le-versement"
-    },
-    {
-      "theme": "Réglementation",
-      "titre": "DPE : le calcul change au 1er janvier",
-      "texte": "Un arrêté du 19 août 2026 baisse de 1,9 à 1,7 le coefficient de l'électricité dans le DPE à partir du 1er janvier 2027. Selon un article du 1er septembre, les DPE en cours restent valables et une attestation gratuite de nouvelle étiquette se télécharge sur le site de l'Ademe. Pour tes clients bailleurs chauffés à l'électrique, regarde la nouvelle étiquette avant de chiffrer des travaux ou une vente.",
+      "titre": "Impôt sur le revenu : tranches relevées de 2,2 %",
+      "texte": "Le budget adopté le 18 décembre 2026 relève les seuils : 11 % dès 11 855 €, 30 % dès 30 230 €, 41 % dès 86 438 € et 45 % dès 185 919 € par part. Ce barème servirait à l'impôt 2027 sur les revenus de 2026. Pour tes clients proches d'un changement de tranche, par exemple avant un versement PER, garde une réserve : au 28 décembre, la loi n'était pas promulguée et la décision du Conseil constitutionnel était attendue d'ici le 31 décembre selon la presse.",
       "statut": "a_verifier",
-      "source": "Localtis, Banque des Territoires",
-      "lien": "https://localtis.banquedesterritoires.fr/bibliotheque-des-actualites/renovation-energetique-les-grands-changements-du-dpe-et-de-maprimerenov-parus-cet-ete"
-    },
-    {
-      "theme": "Taux",
-      "titre": "Crédit immobilier : 3,80 % sur 20 ans en décembre",
-      "texte": "Selon le courtier Meilleurtaux (8 décembre 2026), le taux moyen négocié atteint 3,80 % sur 20 ans et 3,90 % sur 25 ans, hors assurance, soit 0,10 point de plus qu'en novembre. L'OAT 10 ans était à 4,69 % le 2 décembre. Pour tes clients qui achètent à crédit, refais les simulations avec un taux récent : ces offres ne tiendraient que 5 à 7 jours.",
-      "statut": "a_verifier",
-      "source": "Meilleurtaux",
-      "lien": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-montent-encore-en-decembre.html"
+      "source": "Assemblée nationale, texte adopté provisoire",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf"
     },
     {
       "theme": "SCPI",
-      "titre": "Transitions Europe : un hôtel en Espagne",
-      "texte": "Arkéa REIM a annoncé le 21 décembre 2026 l'achat d'un hôtel 4 étoiles d'environ 90 chambres à Gijón, loué à B&B Hotels avec un bail ferme de 15 ans. La SCPI compte désormais 70 immeubles et a investi 440 millions d'euros en 2026 ; le prix et le rendement de l'achat ne sont pas donnés. Une information à partager avec tes clients associés lors du suivi.",
+      "titre": "Parts en attente : neuf SCPI de ta gamme à zéro",
+      "texte": "Selon une liste publiée le 28 décembre 2026 (données au 30 septembre), neuf SCPI de ta gamme n'avaient aucune part en attente de retrait : ActivImmo, Atream Hôtels, Comète, Corum Eurion, Corum Origin, Épargne Pierre Europe, Osmo Énergie, Sofidy Europe Invest et Transitions Europe. Alta Convictions, Épargne Pierre et NCap Régions n'y figurent pas, mais la liste n'est pas complète, donc on ne peut rien en conclure. Utile pour tes clients qui s'inquiètent de la revente, en rappelant que cela ne garantit pas la liquidité future.",
       "statut": "a_verifier",
-      "source": "MeilleureSCPI.com",
-      "lien": "https://www.meilleurescpi.com/actualites/scpi-transitions-europe-un-hotel-en-espagne-pour-son-70e-actif/"
+      "source": "Centrale des SCPI",
+      "lien": "https://www.centraledesscpi.com/article/scpi-sans-part-en-attente-de-retrait-2027"
+    },
+    {
+      "theme": "SCPI",
+      "titre": "Épargne Pierre : revenus mensuels dès janvier",
+      "texte": "Atland Voisin prévoit de verser les revenus d'Épargne Pierre chaque mois à partir de janvier 2027, au lieu de chaque trimestre, selon un article du 27 novembre 2026. Le rythme change, pas le rendement annuel, et les revenus restent non garantis. Préviens tes clients associés qui comptent sur ces versements, surtout s'ils remboursent un crédit : les montants seront plus petits mais plus fréquents.",
+      "statut": "a_verifier",
+      "source": "FranceTransactions.com",
+      "lien": "https://www.francetransactions.com/actus/immobilier/marche-immo/scpi-epargne-pierre-distribution-exceptionnelle.html"
     }
   ]
 }
