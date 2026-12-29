@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-29",
+  "prepareLe": "2026-12-29T19:25:00Z",
+  "fiches": [
+    {
+      "id": "tresorerie-trois-poches",
+      "theme": "entreprise",
+      "titre": "Trésorerie d'entreprise : trier avant de placer",
+      "date": "2026-12-29",
+      "reluLe": "2026-12-29",
+      "essentiel": "Avant de parler de placement à un chef d'entreprise, sépare sa trésorerie en trois : ce qui paie les prochains mois, ce qui attend un projet daté, et ce qui dort vraiment. Seule la troisième partie peut supporter une durée longue.",
+      "points": [
+        {
+          "texte": "La garantie des dépôts couvre aussi les entreprises, jusqu'à 100 000 € par client et par établissement. Les comptes à terme sont couverts. Un contrat de capitalisation souscrit auprès d'un assureur ne l'est pas.",
+          "source": "Fonds de garantie des dépôts, plaquette",
+          "lien": "https://www.garantiedesdepots.fr/sites/default/files/2026-01/06-FGDR-Plaquette_Explicative-2025_FR_WEB.pdf"
+        },
+        {
+          "texte": "Une société à l'impôt sur les sociétés paie 25 % sur ses bénéfices. Un taux de 15 % s'applique jusqu'à 42 500 € de bénéfice si le chiffre d'affaires ne dépasse pas 10 millions d'euros et si le capital, entièrement libéré, est détenu à 75 % au moins par des personnes physiques.",
+          "source": "Entreprendre Service-Public, impôt sur les sociétés",
+          "lien": "https://entreprendre.service-public.gouv.fr/vosdroits/F23575"
+        },
+        {
+          "texte": "Pour un contrat dont la valeur finale est inconnue, une société peut devoir déclarer chaque année un gain forfaitaire, même sans retrait. Il est calculé avec 105 % du taux des emprunts d'État à long terme connu à la souscription, quand la prime ainsi calculée dépasse 10 % du versement.",
+          "source": "BOFiP, primes de remboursement",
+          "lien": "https://bofip.impots.gouv.fr/bofip/2432-PGP.html"
+        }
+      ],
+      "exemple": {
+        "titre": "Une société place 150 000 € de trésorerie pendant un an",
+        "lignes": [
+          {
+            "label": "Gain, si le taux est de 2 %",
+            "valeur": "3 000 €"
+          },
+          {
+            "label": "Impôt sur les sociétés à 25 %",
+            "valeur": "750 €"
+          },
+          {
+            "label": "Gain net pour la société",
+            "valeur": "2 250 €"
+          }
+        ],
+        "note": "Le taux de 2 % est une hypothèse pour le calcul, pas une offre du marché. L'argent reste dans la société : le sortir vers le dirigeant est une autre étape, avec sa propre fiscalité."
+      },
+      "aDire": "Sur vos comptes, quelle somme doit rester disponible pour les salaires, la TVA et l'impôt des six prochains mois ?",
+      "attention": "Fais valider le traitement comptable et fiscal par l'expert-comptable avant toute souscription au nom de la société. Le taux et le seuil de l'impôt sur les sociétés sont ceux de la page officielle vérifiée en février 2026 : la loi de finances pour 2027 peut les changer.",
+      "questions": [
+        {
+          "q": "Une société a 250 000 € sur ses comptes dans une seule banque. Quelle somme est couverte par la garantie des dépôts ?",
+          "choix": [
+            "100 000 €",
+            "250 000 €",
+            "70 000 €",
+            "Rien, la garantie est réservée aux particuliers"
+          ],
+          "pourquoi": "Le plafond est de 100 000 € par client et par établissement, entreprises comprises. Les comptes ouverts dans une même banque s'additionnent."
+        },
+        {
+          "q": "Une société signe un contrat de capitalisation chez un assureur avec 200 000 €. Que couvre la garantie des dépôts ?",
+          "choix": [
+            "Rien sur ce contrat",
+            "100 000 €",
+            "200 000 €",
+            "Seulement les gains"
+          ],
+          "pourquoi": "Le Fonds de garantie des dépôts classe le contrat de capitalisation souscrit auprès d'un assureur parmi les produits non couverts par cette garantie."
+        },
+        {
+          "q": "Une société éligible au taux réduit fait 42 500 € de bénéfice. Quel est son impôt sur les sociétés ?",
+          "choix": [
+            "6 375 €",
+            "10 625 €",
+            "4 250 €",
+            "Zéro, elle est sous le seuil"
+          ],
+          "pourquoi": "Le taux de 15 % s'applique jusqu'à 42 500 € : 42 500 × 15 % = 6 375 €. Le taux de 25 % ne commence qu'au-delà."
+        }
+      ]
+    },
+    {
+      "id": "scpi-parler-de-la-revente",
+      "theme": "scpi",
+      "titre": "SCPI : parle de la revente avant du rendement",
+      "date": "2026-12-29",
+      "reluLe": "2026-12-29",
+      "essentiel": "Un client qui comprend dès le départ comment il sortira d'une SCPI te fera davantage confiance, et sera moins surpris si le marché ralentit. La liquidité se dit au premier rendez-vous, pas le jour où il veut vendre.",
+      "points": [
+        {
+          "texte": "Pour l'AMF, une SCPI est un placement de long terme, sur 10 à 20 ans. Ni le rendement ni le capital investi ne sont garantis.",
+          "source": "AMF, fiche SCPI",
+          "lien": "https://www.amf-france.org/sites/institutionnel/files/pdf/59262/fr/SCPI__un_autre_moyen_d'investir_dans_l'immobilier.pdf"
+        },
+        {
+          "texte": "La revente dépend d'un acheteur. À capital variable, la société de gestion fixe le prix de retrait, mais le retrait suppose en général de nouveaux souscripteurs. À capital fixe, le prix dépend de l'offre et de la demande.",
+          "source": "AMF, fiche SCPI",
+          "lien": "https://www.amf-france.org/sites/institutionnel/files/pdf/59262/fr/SCPI__un_autre_moyen_d'investir_dans_l'immobilier.pdf"
+        },
+        {
+          "texte": "L'AMF cite des frais d'entrée de 5 à 12 % du prix de la part et des frais de gestion de 8 à 10 % des revenus de la SCPI. C'est l'une des raisons de rester longtemps.",
+          "source": "AMF, fiche SCPI",
+          "lien": "https://www.amf-france.org/sites/institutionnel/files/pdf/59262/fr/SCPI__un_autre_moyen_d'investir_dans_l'immobilier.pdf"
+        },
+        {
+          "texte": "Le médiateur de l'AMF raconte le cas d'un associé à qui l'on avait annoncé trois semaines. Sa demande était complète, mais elle ne pouvait pas être exécutée avant au moins six mois, faute d'assez de souscriptions en face.",
+          "source": "AMF, journal du médiateur, 6 mars 2024 (en anglais)",
+          "lien": "https://www.amf-france.org/en/amf-ombudsman/ombudsman-online-diary/latest/scpi-redemption-request-even-if-order-may-be-executed-within-indefinite-period-time"
+        }
+      ],
+      "exemple": {
+        "titre": "10 000 € investis, retrait demandé peu après",
+        "lignes": [
+          {
+            "label": "Somme versée",
+            "valeur": "10 000 €"
+          },
+          {
+            "label": "Frais d'entrée supposés de 10 %",
+            "valeur": "1 000 €"
+          },
+          {
+            "label": "Valeur de retrait",
+            "valeur": "9 000 €"
+          }
+        ],
+        "note": "Hypothèse : prix de part inchangé et frais de 10 %. Le vrai taux est dans le document d'informations clés de chaque SCPI."
+      },
+      "aDire": "Cet argent, êtes-vous certain de ne pas en avoir besoin dans les dix prochaines années ?",
+      "attention": "Ne promets jamais un délai de revente, même si la SCPI n'a aucune part en attente aujourd'hui. Vérifie aussi que ton client garde une épargne de précaution à côté.",
+      "questions": [
+        {
+          "q": "Un client demande le retrait de ses parts de SCPI à capital variable. Son dossier est complet. Quand sera-t-il payé ?",
+          "choix": [
+            "Quand des souscriptions permettent d'exécuter sa demande, sans délai garanti",
+            "Sous trois semaines, c'est la règle",
+            "Sous deux mois au maximum",
+            "Le jour même, au prix de souscription"
+          ],
+          "pourquoi": "Un dossier complet est nécessaire, mais ne suffit pas. Sans souscriptions en face ni fonds de remboursement, l'attente peut durer."
+        },
+        {
+          "q": "Quelle durée de placement l'AMF donne-t-elle pour une SCPI ?",
+          "choix": [
+            "10 à 20 ans",
+            "2 à 3 ans",
+            "5 ans, comme un PEA",
+            "Aucune, on sort quand on veut"
+          ],
+          "pourquoi": "L'AMF présente la SCPI comme un placement de long terme, à réserver à de l'argent dont on n'a pas besoin avant plusieurs années."
+        },
+        {
+          "q": "Dans une SCPI à capital fixe, qu'est-ce qui détermine le prix de revente ?",
+          "choix": [
+            "L'offre et la demande",
+            "La société de gestion, seule",
+            "Le prix payé à l'achat",
+            "L'AMF, chaque trimestre"
+          ],
+          "pourquoi": "À capital fixe, il faut trouver un acheteur et le prix dépend du marché des parts. À capital variable, c'est la société de gestion qui fixe le prix de retrait."
+        }
+      ]
+    },
+    {
+      "id": "assurance-vie-8-ans-70-ans",
+      "theme": "assurance-vie",
+      "titre": "Assurance vie : ce que changent 8 ans et 70 ans",
+      "date": "2026-12-29",
+      "reluLe": "2026-12-29",
+      "essentiel": "Deux dates comptent dans une assurance vie. Les 8 ans du contrat allègent l'impôt sur les gains retirés. Les 70 ans de l'assuré changent les règles de transmission. Elles n'ont pas le même but, et beaucoup de clients les confondent.",
+      "points": [
+        {
+          "texte": "Après 8 ans, les gains retirés profitent chaque année d'un abattement de 4 600 € pour une personne seule et de 9 200 € pour un couple. Il vaut pour l'ensemble des contrats, pas pour chacun.",
+          "source": "Service-Public, fiscalité de l'assurance vie",
+          "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F22414"
+        },
+        {
+          "texte": "Au-delà de l'abattement, le taux est de 7,5 % ou de 12,8 % pour les versements faits depuis le 27 septembre 2017, selon un seuil de 150 000 € de primes. Les prélèvements sociaux de 17,2 % restent dus sur les gains, même sous l'abattement.",
+          "source": "Service-Public, fiscalité de l'assurance vie",
+          "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F22414"
+        },
+        {
+          "texte": "Pour les primes versées avant les 70 ans de l'assuré, chaque bénéficiaire reçoit jusqu'à 152 500 € sans taxe. Au-delà, le prélèvement est de 20 %, puis de 31,25 % après 700 000 €.",
+          "source": "Service-Public, fiscalité de l'assurance vie",
+          "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F22414"
+        },
+        {
+          "texte": "Après 70 ans, l'abattement est de 30 500 € au total, partagé entre les bénéficiaires. Les primes au-delà entrent dans les droits de succession. Le conjoint marié ou pacsé est exonéré dans tous les cas.",
+          "source": "Service-Public, fiscalité de l'assurance vie",
+          "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F22414"
+        }
+      ],
+      "exemple": {
+        "titre": "Un couple retire 40 000 € d'un contrat de plus de 8 ans",
+        "lignes": [
+          {
+            "label": "Part de gains dans le retrait",
+            "valeur": "9 000 €"
+          },
+          {
+            "label": "Abattement du couple",
+            "valeur": "9 200 €"
+          },
+          {
+            "label": "Impôt sur le revenu",
+            "valeur": "0 €"
+          },
+          {
+            "label": "Prélèvements sociaux, 17,2 %",
+            "valeur": "1 548 €"
+          }
+        ],
+        "note": "Exemple inventé, sans autre retrait dans l'année. Sur un fonds en euros, une partie des prélèvements sociaux a souvent déjà été prise chaque année."
+      },
+      "aDire": "Ce contrat, vous l'ouvrez pour vous en servir un jour, pour transmettre, ou pour les deux ?",
+      "attention": "Ne dis pas que l'argent est bloqué pendant 8 ans : le client peut retirer avant, c'est l'impôt sur les gains qui change. Et relis la clause bénéficiaire avec lui, car c'est elle qui décide à qui va l'argent.",
+      "questions": [
+        {
+          "q": "Un parent a versé 300 000 € avant ses 70 ans. À son décès, ses deux enfants reçoivent 150 000 € chacun. Quel prélèvement paient-ils ?",
+          "choix": [
+            "Aucun",
+            "20 % sur 147 500 €",
+            "20 % sur la totalité",
+            "Les droits de succession habituels"
+          ],
+          "pourquoi": "L'abattement de 152 500 € s'applique à chaque bénéficiaire. Chaque enfant reçoit 150 000 €, donc il reste en dessous."
+        },
+        {
+          "q": "Une personne seule a trois contrats de plus de 8 ans. De quel abattement dispose-t-elle dans l'année sur les gains retirés ?",
+          "choix": [
+            "4 600 € au total",
+            "4 600 € par contrat",
+            "9 200 € au total",
+            "30 500 € au total"
+          ],
+          "pourquoi": "L'abattement vaut pour l'ensemble des contrats d'une même personne, pas pour chacun. Il est de 9 200 € pour un couple."
+        },
+        {
+          "q": "Un client verse 100 000 € à 72 ans, pour ses deux enfants. Quel abattement s'applique à son décès sur ces primes ?",
+          "choix": [
+            "30 500 €, à partager entre les deux",
+            "30 500 € pour chacun",
+            "152 500 € pour chacun",
+            "Aucun abattement"
+          ],
+          "pourquoi": "Pour les primes versées après 70 ans, l'abattement de 30 500 € est global et partagé entre les bénéficiaires."
+        }
+      ]
+    },
+    {
+      "id": "credit-pourquoi-emprunter",
+      "theme": "credit",
+      "titre": "Pourquoi emprunter quand on a déjà l'argent ?",
+      "date": "2026-12-29",
+      "reluLe": "2026-12-29",
+      "essentiel": "Emprunter permet de garder son épargne disponible et d'acheter un bien que l'on rembourse avec le temps. Mais le crédit a un coût, et il amplifie aussi les mauvaises décisions. La bonne question n'est pas « combien », c'est « pour quoi faire ».",
+      "points": [
+        {
+          "texte": "Les charges d'emprunt ne doivent pas dépasser 35 % des revenus, et la durée du crédit 25 ans, avec deux ans de plus tolérés si l'entrée dans le logement est décalée.",
+          "source": "Haut Conseil de stabilité financière",
+          "lien": "https://www.economie.gouv.fr/hcsf/mesures/mesure-relative-loctroi-de-credits-immobiliers"
+        },
+        {
+          "texte": "Une banque peut s'écarter de ces règles pour 20 % au plus de ses nouveaux crédits immobiliers du trimestre. Au moins 70 % de cette marge va à l'achat de la résidence principale. Un investisseur y a donc moins facilement accès.",
+          "source": "Haut Conseil de stabilité financière",
+          "lien": "https://www.economie.gouv.fr/hcsf/mesures/mesure-relative-loctroi-de-credits-immobiliers"
+        },
+        {
+          "texte": "Pour un logement loué vide au régime réel, les intérêts d'emprunt se déduisent des loyers. S'ils créent un déficit, cette part se reporte sur les revenus fonciers des 10 années suivantes, pas sur le revenu global.",
+          "source": "Service-Public, revenus fonciers",
+          "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1991"
+        },
+        {
+          "texte": "La banque peut exiger une assurance emprunteur. Elle prend en charge tout ou partie des échéances en cas de décès ou d'invalidité : c'est une protection que n'a pas celui qui paie comptant.",
+          "source": "Service-Public, assurance emprunteur",
+          "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1671"
+        }
+      ],
+      "exemple": {
+        "titre": "200 000 € empruntés sur 20 ans",
+        "lignes": [
+          {
+            "label": "Taux supposé, hors assurance",
+            "valeur": "3,50 %"
+          },
+          {
+            "label": "Mensualité",
+            "valeur": "1 160 €"
+          },
+          {
+            "label": "Coût total des intérêts",
+            "valeur": "78 381 €"
+          }
+        ],
+        "note": "Le taux est une hypothèse. Le crédit n'enrichit que si ce que rapporte l'investissement, après impôt et frais, dépasse ce que coûte l'emprunt."
+      },
+      "aDire": "Si vous payez comptant, que vous reste-t-il le lendemain en cas d'imprévu ?",
+      "attention": "Un investissement financé à crédit peut perdre de la valeur alors que les mensualités restent dues. Montre toujours le cas où les revenus baissent. Et conseiller un crédit demande d'être habilité pour cela.",
+      "questions": [
+        {
+          "q": "Un client gagne 4 000 € par mois et n'a aucun crédit. Quelle mensualité maximale respecte la règle des 35 % ?",
+          "choix": [
+            "1 400 €",
+            "1 320 €",
+            "1 600 €",
+            "2 000 €"
+          ],
+          "pourquoi": "35 % de 4 000 € font 1 400 €. L'assurance de l'emprunt compte dans ce total : la mensualité du crédit seul doit donc être un peu plus basse."
+        },
+        {
+          "q": "Un investissement loué vide, au régime réel, est en déficit à cause des intérêts d'emprunt. Que devient cette part du déficit ?",
+          "choix": [
+            "Elle se reporte sur les revenus fonciers des 10 années suivantes",
+            "Elle se déduit du salaire sans limite",
+            "Elle est perdue",
+            "Elle est remboursée par l'État"
+          ],
+          "pourquoi": "Seule la part du déficit qui vient des autres charges peut réduire le revenu global, dans une limite. Celle des intérêts attend des revenus fonciers futurs."
+        },
+        {
+          "q": "Quand un crédit immobilier enrichit-il un investisseur ?",
+          "choix": [
+            "Quand ce que rapporte le bien, après impôt et frais, dépasse le coût du crédit",
+            "Toujours, grâce à l'effet de levier",
+            "Dès que les loyers existent",
+            "Quand la durée dépasse 20 ans"
+          ],
+          "pourquoi": "L'effet de levier joue dans les deux sens. Si le bien rapporte moins que ne coûte l'emprunt, le crédit creuse la perte."
+        }
+      ]
+    }
+  ]
+}
