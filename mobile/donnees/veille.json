@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-29",
-  "prepareLe": "2026-12-29T05:40:48Z",
+  "date": "2026-12-30",
+  "prepareLe": "2026-12-30T05:41:00Z",
   "points": [
     {
       "theme": "Fiscalité",
-      "titre": "Don pour un logement : fin le 31 décembre",
-      "texte": "L'exonération des dons d'argent destinés à l'achat d'un logement neuf ou à la rénovation énergétique de la résidence principale s'arrête le 31 décembre 2026. Elle va jusqu'à 100 000 € par donateur (parent, grand-parent, arrière-grand-parent, ou oncle et tante sans enfant) et 300 000 € par projet, avec une somme à utiliser dans les six mois environ et cinq ans de résidence principale ou de location. À rappeler tout de suite à tes clients qui aident un proche sur un projet déjà lancé : je n'ai pas trouvé de prolongation annoncée.",
-      "statut": "verifie",
-      "source": "Service-Public.gouv.fr",
-      "lien": "https://www.service-public.gouv.fr/particuliers/actualites/A18081?lang=en"
+      "titre": "Budget 2027 : décision attendue aujourd'hui",
+      "texte": "Le Conseil constitutionnel doit rendre sa décision sur le budget 2027 ce mercredi 30 décembre 2026, selon une source citée par l'AFP. Tant que la loi n'est pas validée puis publiée, le barème, l'abattement des retraités et les règles du meublé peuvent encore changer. Pour tes clients qui veulent agir avant le 31 décembre, présente ces mesures comme probables, pas comme acquises.",
+      "statut": "a_verifier",
+      "source": "Echos Plus",
+      "lien": "https://echosplus.com/2026/12/29/budgets-2027-les-mesures-dans-le-viseur-du-conseil-constitutionnel/"
     },
     {
       "theme": "Fiscalité",
-      "titre": "Impôt sur le revenu : tranches relevées de 2,2 %",
-      "texte": "Le budget adopté le 18 décembre 2026 relève les seuils : 11 % dès 11 855 €, 30 % dès 30 230 €, 41 % dès 86 438 € et 45 % dès 185 919 € par part. Ce barème servirait à l'impôt 2027 sur les revenus de 2026. Pour tes clients proches d'un changement de tranche, par exemple avant un versement PER, garde une réserve : au 28 décembre, la loi n'était pas promulguée et la décision du Conseil constitutionnel était attendue d'ici le 31 décembre selon la presse.",
+      "titre": "Retraités : abattement plafonné à 1 000 €",
+      "texte": "Le budget adopté le 18 décembre 2026 garde l'abattement de 10 % sur les pensions, mais le plafonne à 1 000 € au lieu de 4 439 € par foyer, dès les revenus de 2026. Sont concernés tes clients retraités dont les pensions dépassent 10 000 € par an : jusqu'à 3 439 € de revenu imposable en plus, soit environ 1 032 € d'impôt dans la tranche à 30 %. Une exception est prévue pour certains foyers très peu imposés, et la loi n'était pas encore promulguée au 29 décembre.",
+      "statut": "a_verifier",
+      "source": "Centrale des SCPI",
+      "lien": "https://www.centraledesscpi.com/article/abattement-10-pourcent-retraites-plafonne-1000-euros-2027"
+    },
+    {
+      "theme": "Fiscalité",
+      "titre": "Location meublée : amortissement plafonné",
+      "texte": "Pour le meublé non professionnel, le budget adopté le 18 décembre 2026 limite l'amortissement à 2,5 % et 10 000 € par an et par foyer, ou 1,5 % et 5 000 € pour un meublé de tourisme, et la part non déduite serait perdue. L'application est annoncée pour les exercices clos à partir du 1er janvier 2027, avec une exclusion pour certaines résidences étudiantes, seniors et médicalisées. À revoir avec tes clients en LMNP au réel et leur comptable : le sort des locations commencées avant le 1er octobre 2026 reste à confirmer dans le texte publié.",
       "statut": "a_verifier",
       "source": "Assemblée nationale, texte adopté provisoire",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf"
     },
     {
-      "theme": "SCPI",
-      "titre": "Parts en attente : neuf SCPI de ta gamme à zéro",
-      "texte": "Selon une liste publiée le 28 décembre 2026 (données au 30 septembre), neuf SCPI de ta gamme n'avaient aucune part en attente de retrait : ActivImmo, Atream Hôtels, Comète, Corum Eurion, Corum Origin, Épargne Pierre Europe, Osmo Énergie, Sofidy Europe Invest et Transitions Europe. Alta Convictions, Épargne Pierre et NCap Régions n'y figurent pas, mais la liste n'est pas complète, donc on ne peut rien en conclure. Utile pour tes clients qui s'inquiètent de la revente, en rappelant que cela ne garantit pas la liquidité future.",
+      "theme": "Taux",
+      "titre": "OAT 10 ans : environ 4,71 % fin décembre",
+      "texte": "L'emprunt d'État français à 10 ans était à environ 4,71 % le 29 décembre 2026, en légère hausse sur un mois. La BCE a relevé son taux de dépôt à 2,75 % le 17 décembre, et les marchés n'excluent pas une nouvelle hausse en mars. Pour tes clients qui préparent un achat à crédit, une baisse rapide des taux n'est donc pas le scénario à retenir par défaut.",
       "statut": "a_verifier",
-      "source": "Centrale des SCPI",
-      "lien": "https://www.centraledesscpi.com/article/scpi-sans-part-en-attente-de-retrait-2027"
-    },
-    {
-      "theme": "SCPI",
-      "titre": "Épargne Pierre : revenus mensuels dès janvier",
-      "texte": "Atland Voisin prévoit de verser les revenus d'Épargne Pierre chaque mois à partir de janvier 2027, au lieu de chaque trimestre, selon un article du 27 novembre 2026. Le rythme change, pas le rendement annuel, et les revenus restent non garantis. Préviens tes clients associés qui comptent sur ces versements, surtout s'ils remboursent un crédit : les montants seront plus petits mais plus fréquents.",
-      "statut": "a_verifier",
-      "source": "FranceTransactions.com",
-      "lien": "https://www.francetransactions.com/actus/immobilier/marche-immo/scpi-epargne-pierre-distribution-exceptionnelle.html"
+      "source": "Trading Economics",
+      "lien": "https://fr.tradingeconomics.com/france/government-bond-yield"
     }
   ]
 }
