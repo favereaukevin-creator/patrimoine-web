@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-29",
-  "prepareLe": "2026-12-29T19:25:00Z",
+  "date": "2026-12-30",
+  "prepareLe": "2026-12-30T05:14:03Z",
   "fiches": [
     {
       "id": "tresorerie-trois-poches",
       "theme": "entreprise",
       "titre": "Trésorerie d'entreprise : trier avant de placer",
       "date": "2026-12-29",
-      "reluLe": "2026-12-29",
+      "reluLe": "2026-12-30",
       "essentiel": "Avant de parler de placement à un chef d'entreprise, sépare sa trésorerie en trois : ce qui paie les prochains mois, ce qui attend un projet daté, et ce qui dort vraiment. Seule la troisième partie peut supporter une durée longue.",
       "points": [
         {
@@ -326,6 +326,95 @@
             "Quand la durée dépasse 20 ans"
           ],
           "pourquoi": "L'effet de levier joue dans les deux sens. Si le bien rapporte moins que ne coûte l'emprunt, le crédit creuse la perte."
+        }
+      ]
+    },
+    {
+      "id": "transmission-donner-nue-propriete",
+      "theme": "transmission",
+      "titre": "Donner la maison aux enfants et continuer d'y vivre",
+      "date": "2026-12-30",
+      "reluLe": "2026-12-30",
+      "essentiel": "Un client veut transmettre un bien, mais garder le droit d'y vivre ou d'en toucher les loyers. Il peut donner la nue-propriété et garder l'usufruit. Les droits de donation sont alors calculés sur une partie de la valeur, fixée selon son âge.",
+      "points": [
+        {
+          "texte": "L'usufruitier utilise le bien ou le loue, et touche les revenus. Il paie l'entretien et la taxe foncière. Le nu-propriétaire paie en principe les grosses réparations. Vendre le bien entier demande l'accord des deux.",
+          "source": "Service-Public, l'usufruit",
+          "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F934"
+        },
+        {
+          "texte": "Un barème fiscal fixe la valeur de la nue-propriété selon l'âge de l'usufruitier : 50 % du bien de 51 à 60 ans, 60 % de 61 à 70 ans, 70 % de 71 à 80 ans. Plus le parent donne tôt, plus la part taxable est faible.",
+          "source": "Service-Public, l'usufruit",
+          "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F934"
+        },
+        {
+          "texte": "Chaque enfant profite d'un abattement de 100 000 € sur ce que lui donne chacun de ses parents. Il se reconstitue au bout de 15 ans. Seul ce qui dépasse est taxé, par tranches. Pour un bien immobilier, le notaire est obligatoire.",
+          "source": "Service-Public, droits de donation",
+          "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14205"
+        },
+        {
+          "texte": "Au décès de l'usufruitier, l'enfant retrouve la pleine propriété. Cette réunion de l'usufruit et de la nue-propriété ne donne lieu, en principe, à aucun impôt ni taxe.",
+          "source": "BOFiP, réunion de l'usufruit (§ 130)",
+          "lien": "https://bofip.impots.gouv.fr/bofip/3289-PGP.html"
+        },
+        {
+          "texte": "Si le parent décède dans les trois mois qui suivent la donation, le fisc peut présumer que le bien lui appartenait encore en entier et le compter dans la succession.",
+          "source": "BOFiP, présomption de propriété",
+          "lien": "https://bofip.impots.gouv.fr/bofip/2333-PGP.html"
+        }
+      ],
+      "exemple": {
+        "titre": "Un parent de 65 ans donne à son enfant unique la nue-propriété d'un bien de 300 000 €",
+        "lignes": [
+          {
+            "label": "Nue-propriété, 60 % du bien",
+            "valeur": "180 000 €"
+          },
+          {
+            "label": "Part taxée après abattement",
+            "valeur": "80 000 €"
+          },
+          {
+            "label": "Droits de donation",
+            "valeur": "14 194 €"
+          },
+          {
+            "label": "Droits si tout était donné",
+            "valeur": "38 194 €"
+          }
+        ],
+        "note": "Exemple inventé : le parent est seul propriétaire et n'a rien donné à cet enfant depuis 15 ans. Droits arrondis à l'euro, hors frais de notaire."
+      },
+      "aDire": "Ce bien, voulez-vous pouvoir le vendre seul un jour, ou surtout y vivre et en garder les loyers ?",
+      "attention": "Le parent perd la liberté de vendre seul le bien entier : ne propose pas ce schéma à quelqu'un qui pourrait avoir besoin de ce capital. Fais valider l'acte par un notaire. Barème et abattement ont été lus fin décembre 2026 : revérifie-les après la publication de la loi de finances pour 2027.",
+      "questions": [
+        {
+          "q": "Une mère a donné la nue-propriété de sa maison à son fils et gardé l'usufruit. Qui peut décider de vendre la maison entière ?",
+          "choix": [
+            "Les deux, d'un commun accord",
+            "La mère seule, car elle y habite",
+            "Le fils seul, car il est nu-propriétaire"
+          ],
+          "pourquoi": "Chacun peut céder son propre droit. Mais la vente de la pleine propriété demande l'accord de l'usufruitier et du nu-propriétaire."
+        },
+        {
+          "q": "Un père de 72 ans donne à sa fille la nue-propriété d'un bien de 200 000 €. C'est son premier don. Sur quelle somme sont calculés les droits ?",
+          "choix": [
+            "40 000 €",
+            "140 000 €",
+            "100 000 €",
+            "20 000 €"
+          ],
+          "pourquoi": "À 72 ans, la nue-propriété vaut 70 % : 200 000 × 70 % = 140 000 €. Moins l'abattement de 100 000 €, il reste 40 000 €."
+        },
+        {
+          "q": "Un parent décède 5 ans après avoir donné la nue-propriété d'un bien par acte notarié. Que doit l'enfant pour récupérer l'usufruit ?",
+          "choix": [
+            "En principe, aucun impôt",
+            "Des droits sur la valeur de l'usufruit",
+            "Des droits sur la valeur du bien entier"
+          ],
+          "pourquoi": "L'usufruit s'éteint au décès de l'usufruitier et rejoint la nue-propriété sans impôt ni taxe. L'erreur courante est de croire qu'il est taxé dans la succession."
         }
       ]
     }
