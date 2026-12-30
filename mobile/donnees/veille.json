@@ -1,30 +1,30 @@
 {
   "date": "2026-12-30",
-  "prepareLe": "2026-12-30T05:41:00Z",
+  "prepareLe": "2026-12-30T05:41:37Z",
   "points": [
     {
       "theme": "Fiscalité",
       "titre": "Budget 2027 : décision attendue aujourd'hui",
-      "texte": "Le Conseil constitutionnel doit rendre sa décision sur le budget 2027 ce mercredi 30 décembre 2026, selon une source citée par l'AFP. Tant que la loi n'est pas validée puis publiée, le barème, l'abattement des retraités et les règles du meublé peuvent encore changer. Pour tes clients qui veulent agir avant le 31 décembre, présente ces mesures comme probables, pas comme acquises.",
+      "texte": "Le Conseil constitutionnel doit rendre sa décision sur le budget 2027 ce mercredi 30 décembre 2026, selon une source citée par l'AFP. Tant que la loi n'est pas validée puis publiée, ses mesures (barème, abattement des retraités, meublé, dons) peuvent encore changer. Pour tes clients qui veulent agir avant le 31 décembre, présente-les comme probables, pas comme acquises.",
       "statut": "a_verifier",
       "source": "Echos Plus",
       "lien": "https://echosplus.com/2026/12/29/budgets-2027-les-mesures-dans-le-viseur-du-conseil-constitutionnel/"
     },
     {
       "theme": "Fiscalité",
-      "titre": "Retraités : abattement plafonné à 1 000 €",
-      "texte": "Le budget adopté le 18 décembre 2026 garde l'abattement de 10 % sur les pensions, mais le plafonne à 1 000 € au lieu de 4 439 € par foyer, dès les revenus de 2026. Sont concernés tes clients retraités dont les pensions dépassent 10 000 € par an : jusqu'à 3 439 € de revenu imposable en plus, soit environ 1 032 € d'impôt dans la tranche à 30 %. Une exception est prévue pour certains foyers très peu imposés, et la loi n'était pas encore promulguée au 29 décembre.",
+      "titre": "Taxe foncière : bases relevées de 3,1 % en 2027",
+      "texte": "Les bases servant à calculer la taxe foncière des logements et des terrains nus montent de 3,1 % en 2027, d'après une note de l'Association des maires de France du 18 décembre 2026. La taxe foncière augmentera donc d'autant même si la commune ne touche pas à son taux ; les locaux professionnels suivent un autre calcul. À intégrer dans les charges de tes clients propriétaires, surtout les bailleurs dont la trésorerie est serrée.",
       "statut": "a_verifier",
-      "source": "Centrale des SCPI",
-      "lien": "https://www.centraledesscpi.com/article/abattement-10-pourcent-retraites-plafonne-1000-euros-2027"
+      "source": "Association des maires de France",
+      "lien": "https://www.amf.asso.fr/documents-revalorisation-bases-locaux-dhabitationet-terrains-nus--31-en-2027/43460"
     },
     {
       "theme": "Fiscalité",
-      "titre": "Location meublée : amortissement plafonné",
-      "texte": "Pour le meublé non professionnel, le budget adopté le 18 décembre 2026 limite l'amortissement à 2,5 % et 10 000 € par an et par foyer, ou 1,5 % et 5 000 € pour un meublé de tourisme, et la part non déduite serait perdue. L'application est annoncée pour les exercices clos à partir du 1er janvier 2027, avec une exclusion pour certaines résidences étudiantes, seniors et médicalisées. À revoir avec tes clients en LMNP au réel et leur comptable : le sort des locations commencées avant le 1er octobre 2026 reste à confirmer dans le texte publié.",
+      "titre": "Dispositif Jeanbrun : un cadre plus souple",
+      "texte": "Selon un article du 19 décembre 2026, le budget 2027 porte l'amortissement maximal de 8 000 à 10 000 € par an et par foyer en loyer intermédiaire, relève de 10 % les plafonds de ces loyers pour les nouveaux baux et permet de louer à un proche hors du foyer fiscal. Rien ne s'applique avant la publication de la loi. À suivre pour tes clients qui étudient un investissement locatif, surtout pour loger un parent ou un enfant.",
       "statut": "a_verifier",
-      "source": "Assemblée nationale, texte adopté provisoire",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf"
+      "source": "MySweetImmo",
+      "lien": "https://www.mysweetimmo.com/2026/12/19/dispositif-jeanbrun-2027-investissement-locatif/"
     },
     {
       "theme": "Taux",
