@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>Mon budget mensuel</title>
+<!--
+  Page envoyée au client par mail après le R1 (Sillon › Budget › « Envoyer au client »).
+  Le client remplit les grands postes, puis les renvoie par mail à son conseiller ; le conseiller
+  colle ce mail dans Sillon. Les intitulés des postes doivent rester ceux de src/lib/budgetClient.ts
+  (POSTES_BUDGET) : un test le vérifie. Aucune donnée ne quitte l'appareil, sauf par le mail du client.
+  Paramètres après le « # » : c = nom du conseiller, m = son courriel, t=tu pour tutoyer.
+-->
+<style>
+  :root{ --ink:#16232E; --line:#E4E8E7; --paper:#F4F6F5; --petrole:#2B4C5C; --ble:#B08D57; --muted:#6F7A80; --green:#4E8C6A; --red:#B0574A; }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;}
+  .wrap{max-width:760px;margin:0 auto;padding:32px 18px 60px;}
+  .eyebrow{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ble);margin-bottom:8px;}
+  h1{font-family:Georgia,'Times New Roman',serif;font-size:30px;margin:0 0 8px;color:var(--petrole);}
+  h2{font-size:16px;margin:0 0 4px;}
+  .sub{font-size:15px;color:#4F5B63;line-height:1.55;margin:0 0 22px;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:18px;}
+  .hint{font-size:13px;color:var(--muted);line-height:1.5;margin:0 0 12px;}
+  .ligne{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #F0F2F1;}
+  .ligne:last-child{border-bottom:none;}
+  .ligne .lib{flex:1;font-size:14px;}
+  .ligne input.lib{border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;}
+  .montant{display:flex;align-items:center;gap:6px;white-space:nowrap;}
+  .montant input{width:110px;text-align:right;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;font-size:15px;background:#F9FAFA;}
+  input:focus{outline:none;border-color:var(--ble);}
+  .unite{font-size:12px;color:var(--muted);}
+  .suppr{border:none;background:none;color:var(--muted);cursor:pointer;font-size:15px;}
+  .btn{border:none;border-radius:10px;padding:12px 16px;font:inherit;font-weight:600;cursor:pointer;}
+  .btn-ble{background:var(--ble);color:#fff;}
+  .btn-petrole{background:var(--petrole);color:#fff;}
+  .btn-ghost{background:#EFF1F0;color:var(--ink);}
+  .btn-lien{background:none;border:none;color:var(--petrole);font:inherit;font-size:14px;text-decoration:underline;cursor:pointer;padding:6px 0;}
+  .boutons{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:6px;}
+  .totaux{background:var(--petrole);color:#fff;}
+  .tot{display:flex;justify-content:space-between;font-size:15px;margin:6px 0;color:rgba(255,255,255,.8);}
+  .tot b{color:#fff;font-variant-numeric:tabular-nums;}
+  .reste{font-family:Georgia,serif;font-size:24px;}
+  .choix{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  @media(max-width:620px){.choix{grid-template-columns:1fr}.montant input{width:92px}}
+  .choix .card{margin:0;}
+  .message{font-size:13px;color:var(--green);margin-top:8px;min-height:18px;}
+  .pied{font-size:12px;color:var(--muted);text-align:center;line-height:1.6;margin-top:20px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Mon budget mensuel</div>
+  <h1>Où part mon argent chaque mois ?</h1>
+  <p class="sub" id="intro"></p>
+
+  <div class="card">
+    <h2 id="titreRevenus"></h2>
+    <p class="hint" id="aideRevenus"></p>
+    <div class="ligne">
+      <span class="lib">Revenus du foyer</span>
+      <span class="montant"><input id="revenus" type="text" inputmode="decimal" placeholder="0" aria-label="Revenus du foyer" /><span class="unite">€/mois</span></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 id="titreCharges"></h2>
+    <p class="hint" id="aideCharges"></p>
+    <div id="postes"></div>
+    <div id="autres"></div>
+    <button type="button" class="btn-lien" id="ajouter">+ Ajouter une ligne</button>
+  </div>
+
+  <div class="card totaux">
+    <div class="tot"><span>Revenus</span><b id="totRevenus">—</b></div>
+    <div class="tot"><span>Charges</span><b id="totCharges">—</b></div>
+    <div class="tot"><span>Épargne</span><b id="totEpargne">—</b></div>
+    <div class="tot reste"><span>Reste chaque mois</span><b id="totReste">—</b></div>
+  </div>
+
+  <div class="card">
+    <div class="boutons">
+      <button type="button" class="btn btn-ble" id="envoyer">✉️ Envoyer à mon conseiller</button>
+      <button type="button" class="btn btn-ghost" id="copier">Copier le résumé</button>
+    </div>
+    <div class="message" id="message"></div>
+    <p class="hint" id="aideEnvoi" style="margin:6px 0 0"></p>
+  </div>
+
+  <h2 id="titreAutres" style="margin:26px 0 10px"></h2>
+  <div class="choix">
+    <div class="card">
+      <h2 id="titreReleves"></h2>
+      <p class="hint" id="aideReleves"></p>
+      <button type="button" class="btn btn-petrole" id="releves">Envoyer mes relevés</button>
+    </div>
+    <div class="card">
+      <h2>Ensemble, au prochain rendez-vous</h2>
+      <p class="hint" id="aideEnsemble"></p>
+    </div>
+  </div>
+
+  <p class="pied" id="pied"></p>
+</div>
+
+<script>
+(function () {
+  // Les grandes lignes : mêmes intitulés que Sillon (src/lib/budgetClient.ts, POSTES_BUDGET).
+  var POSTES = [
+    ['Loyer / Crédit immobilier', 'fixes'],
+    ['Énergie (électricité, gaz, eau)', 'fixes'],
+    ['Assurances (habitation, auto…)', 'fixes'],
+    ['Téléphone / Internet', 'fixes'],
+    ['Abonnements (streaming, salle…)', 'fixes'],
+    ['Impôts (IR, taxe foncière…)', 'fixes'],
+    ['Garde d\'enfants / école', 'fixes'],
+    ['Courses alimentaires', 'variables'],
+    ['Carburant / transports', 'variables'],
+    ['Restaurants / sorties', 'variables'],
+    ['Shopping / loisirs', 'variables'],
+    ['Santé (mutuelle, pharmacie…)', 'courantes'],
+    ['Entretien (voiture, maison…)', 'courantes'],
+    ['Épargne mensuelle (livret, AV…)', 'epargne']
+  ];
+  var CLE = 'sillon_mon_budget_v1';
+
+  var p = new URLSearchParams(location.hash.slice(1));
+  var conseiller = (p.get('c') || '').trim();
+  var courriel = (p.get('m') || '').trim();
+  var tu = p.get('t') === 'tu';
+  var t = function (a, b) { return tu ? a : b; };
+  var prenomConseiller = conseiller.split(' ')[0] || '';
+
+  function texte(id, s) { document.getElementById(id).textContent = s; }
+  texte('intro', t('Remplis', 'Remplissez') + ' les montants que ' + t('tu connais', 'vous connaissez') + ', en euros par mois, puis ' +
+    t('envoie-les', 'envoyez-les') + (conseiller ? ' à ' + conseiller : ' à ' + t('ton', 'votre') + ' conseiller') +
+    '. Une estimation suffit : ' + t('laisse', 'laissez') + ' vide ce qui ne ' + t('te', 'vous') + ' concerne pas.');
+  texte('titreRevenus', t('Tes revenus', 'Vos revenus'));
+  texte('aideRevenus', 'Salaires, pensions, loyers perçus… nets, pour tout le foyer.');
+  texte('titreCharges', t('Tes dépenses', 'Vos dépenses'));
+  texte('aideCharges', t('Pour une dépense annuelle (taxe foncière, assurance auto…), divise par 12.', 'Pour une dépense annuelle (taxe foncière, assurance auto…), divisez par 12.'));
+  texte('aideEnvoi', t('Ta messagerie s\'ouvre avec le résumé déjà écrit : il ne reste qu\'à l\'envoyer. Si elle ne s\'ouvre pas, copie le résumé et colle-le dans un mail.',
+    'Votre messagerie s\'ouvre avec le résumé déjà écrit : il ne reste qu\'à l\'envoyer. Si elle ne s\'ouvre pas, copiez le résumé et collez-le dans un mail.'));
+  texte('titreAutres', t('Tu préfères faire autrement ?', 'Vous préférez faire autrement ?'));
+  texte('titreReleves', t('Avec tes relevés', 'Avec vos relevés'));
+  texte('aideReleves', t('Télécharge les opérations de tes 3 derniers mois depuis l\'espace en ligne de ta banque (fichier CSV ou Excel) et envoie-les en pièce jointe : ', 'Téléchargez les opérations de vos 3 derniers mois depuis l\'espace en ligne de votre banque (fichier CSV ou Excel) et envoyez-les en pièce jointe : ') +
+    (prenomConseiller || t('ton conseiller', 'votre conseiller')) + ' s\'occupe du classement.');
+  texte('aideEnsemble', t('Rien à faire d\'ici là : on le remplit ensemble, en quelques minutes, lors de notre prochain rendez-vous.', 'Rien à faire d\'ici là : nous le remplirons ensemble, en quelques minutes, lors de notre prochain rendez-vous.'));
+  texte('pied', 'Rien n\'est enregistré en ligne : les montants restent sur cet appareil et ne partent que dans le mail ' + t('que tu envoies.', 'que vous envoyez.'));
+
+  var etat = { revenus: '', montants: {}, autres: [] };
+  try { var lu = JSON.parse(localStorage.getItem(CLE) || 'null'); if (lu) etat = lu; } catch (e) {}
+  etat.montants = etat.montants || {}; etat.autres = etat.autres || [];
+
+  function nombre(s) {
+    var v = String(s || '').replace(/[\s  €]/g, '');
+    if (!v) return 0;
+    var i = Math.max(v.lastIndexOf(','), v.lastIndexOf('.'));
+    if (i > -1 && v.length - i - 1 <= 2) v = v.slice(0, i).replace(/[.,]/g, '') + '.' + v.slice(i + 1);
+    else v = v.replace(/[.,]/g, '');
+    var n = parseFloat(v);
+    return isFinite(n) ? n : 0;
+  }
+  function euros(n) { return Math.round(n).toLocaleString('fr-FR') + ' €'; }
+  function enregistrer() { try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (e) {} }
+
+  function champMontant(valeur, onInput, libelle) {
+    var span = document.createElement('span'); span.className = 'montant';
+    var inp = document.createElement('input'); inp.type = 'text'; inp.inputMode = 'decimal'; inp.placeholder = '0';
+    inp.value = valeur || ''; inp.setAttribute('aria-label', libelle);
+    inp.addEventListener('input', function () { onInput(inp.value); });
+    var u = document.createElement('span'); u.className = 'unite'; u.textContent = '€/mois';
+    span.appendChild(inp); span.appendChild(u);
+    return span;
+  }
+
+  var boitePostes = document.getElementById('postes');
+  POSTES.forEach(function (po) {
+    var l = document.createElement('div'); l.className = 'ligne';
+    var lib = document.createElement('span'); lib.className = 'lib'; lib.textContent = po[0];
+    l.appendChild(lib);
+    l.appendChild(champMontant(etat.montants[po[0]], function (v) { etat.montants[po[0]] = v; maj(); }, po[0]));
+    boitePostes.appendChild(l);
+  });
+
+  var boiteAutres = document.getElementById('autres');
+  function dessinerAutres() {
+    boiteAutres.innerHTML = '';
+    etat.autres.forEach(function (a, i) {
+      var l = document.createElement('div'); l.className = 'ligne';
+      var lib = document.createElement('input'); lib.className = 'lib'; lib.placeholder = 'Autre dépense…'; lib.value = a.label || '';
+      lib.setAttribute('aria-label', 'Intitulé de la dépense');
+      lib.addEventListener('input', function () { a.label = lib.value; maj(); });
+      l.appendChild(lib);
+      l.appendChild(champMontant(a.montant, function (v) { a.montant = v; maj(); }, 'Montant'));
+      var x = document.createElement('button'); x.type = 'button'; x.className = 'suppr'; x.title = 'Supprimer'; x.textContent = '✕';
+      x.addEventListener('click', function () { etat.autres.splice(i, 1); dessinerAutres(); maj(); });
+      l.appendChild(x);
+      boiteAutres.appendChild(l);
+    });
+  }
+  document.getElementById('ajouter').addEventListener('click', function () { etat.autres.push({ label: '', montant: '' }); dessinerAutres(); });
+  dessinerAutres();
+
+  var revenus = document.getElementById('revenus');
+  revenus.value = etat.revenus || '';
+  revenus.addEventListener('input', function () { etat.revenus = revenus.value; maj(); });
+
+  function totaux() {
+    var charges = 0, epargne = 0;
+    POSTES.forEach(function (po) { var v = nombre(etat.montants[po[0]]); if (po[1] === 'epargne') epargne += v; else charges += v; });
+    etat.autres.forEach(function (a) { charges += nombre(a.montant); });
+    var rev = nombre(etat.revenus);
+    return { revenus: rev, charges: charges, epargne: epargne, reste: rev - charges - epargne };
+  }
+  function maj() {
+    var x = totaux();
+    texte('totRevenus', x.revenus ? euros(x.revenus) : '—');
+    texte('totCharges', euros(x.charges));
+    texte('totEpargne', euros(x.epargne));
+    texte('totReste', x.revenus ? euros(x.reste) : '—');
+    enregistrer();
+  }
+  maj();
+
+  function resume() {
+    var l = [];
+    l.push('Bonjour' + (prenomConseiller ? ' ' + prenomConseiller : '') + ',', '', 'Voici mon budget mensuel :', '');
+    if (nombre(etat.revenus)) l.push('Revenus du foyer : ' + euros(nombre(etat.revenus)) + '/mois', '');
+    POSTES.forEach(function (po) { var v = nombre(etat.montants[po[0]]); if (v) l.push(po[0] + ' : ' + euros(v) + '/mois'); });
+    etat.autres.forEach(function (a) { var v = nombre(a.montant); if (v) l.push('Autre — ' + ((a.label || '').trim() || 'Divers') + ' : ' + euros(v) + '/mois'); });
+    var x = totaux();
+    l.push('', 'Total des charges : ' + euros(x.charges) + '/mois', 'Total épargne : ' + euros(x.epargne) + '/mois');
+    if (x.revenus) l.push('Reste chaque mois : ' + euros(x.reste) + '/mois');
+    l.push('', 'Bonne journée,');
+    return l.join('\n');
+  }
+  function mailto(objet, corps) {
+    return 'mailto:' + encodeURIComponent(courriel) + '?subject=' + encodeURIComponent(objet) + '&body=' + encodeURIComponent(corps);
+  }
+  function message(s) { texte('message', s); }
+
+  document.getElementById('envoyer').addEventListener('click', function () {
+    var x = totaux();
+    if (!x.revenus && !x.charges && !x.epargne) { message(t('Remplis au moins un montant avant d\'envoyer.', 'Remplissez au moins un montant avant d\'envoyer.')); return; }
+    location.href = mailto('Mon budget mensuel', resume());
+    message(t('Ta messagerie s\'ouvre…', 'Votre messagerie s\'ouvre…'));
+  });
+  document.getElementById('copier').addEventListener('click', function () {
+    var s = resume();
+    var fini = function () { message(t('Résumé copié : colle-le dans un mail', 'Résumé copié : collez-le dans un mail') + (courriel ? ' à ' + courriel : '') + '.'); };
+    if (navigator.clipboard) navigator.clipboard.writeText(s).then(fini, function () { prompt('Copiez ce texte :', s); });
+    else { prompt('Copiez ce texte :', s); }
+  });
+  document.getElementById('releves').addEventListener('click', function () {
+    location.href = mailto('Mes relevés bancaires', 'Bonjour' + (prenomConseiller ? ' ' + prenomConseiller : '') + ',\n\nVoici mes relevés des 3 derniers mois (en pièces jointes).\n\nBonne journée,');
+  });
+})();
+</script>
+</body>
+</html>

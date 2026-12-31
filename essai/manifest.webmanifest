@@ -1,0 +1,22 @@
+{
+  "name": "Sillon — Outils conseil",
+  "short_name": "Sillon",
+  "start_url": "/patrimoine-web/essai/",
+  "scope": "/patrimoine-web/essai/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0F4C5C",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/patrimoine-web/essai/icones/icone-256.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    },
+    {
+      "src": "/patrimoine-web/essai/icones/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
