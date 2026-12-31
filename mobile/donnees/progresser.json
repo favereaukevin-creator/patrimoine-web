@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "prepareLe": "2026-12-30T05:14:03Z",
+  "date": "2026-12-31",
+  "prepareLe": "2026-12-31T05:14:30Z",
   "fiches": [
     {
       "id": "tresorerie-trois-poches",
@@ -84,7 +84,7 @@
       "theme": "scpi",
       "titre": "SCPI : parle de la revente avant du rendement",
       "date": "2026-12-29",
-      "reluLe": "2026-12-29",
+      "reluLe": "2026-12-31",
       "essentiel": "Un client qui comprend dès le départ comment il sortira d'une SCPI te fera davantage confiance, et sera moins surpris si le marché ralentit. La liquidité se dit au premier rendez-vous, pas le jour où il veut vendre.",
       "points": [
         {
@@ -415,6 +415,96 @@
             "Des droits sur la valeur du bien entier"
           ],
           "pourquoi": "L'usufruit s'éteint au décès de l'usufruitier et rejoint la nue-propriété sans impôt ni taxe. L'erreur courante est de croire qu'il est taxé dans la succession."
+        }
+      ]
+    },
+    {
+      "id": "retraite-per-deduire-ou-non",
+      "theme": "retraite",
+      "titre": "PER : l'impôt économisé aujourd'hui, l'impôt payé demain",
+      "date": "2026-12-31",
+      "reluLe": "2026-12-31",
+      "essentiel": "Un client te demande combien le PER lui fait économiser d'impôt. La vraie réponse compare deux moments : sa tranche d'imposition quand il verse, et celle qu'il aura quand il récupérera son argent. Si la seconde est plus basse, la déduction est intéressante. Sinon, elle repousse surtout l'impôt.",
+      "points": [
+        {
+          "texte": "Les versements volontaires faits avant 70 ans sont déduits du revenu imposable, sauf si le client y renonce. Ce choix se déclare au gestionnaire à chaque versement. Depuis le 1er janvier 2026, un versement fait après 70 ans n'est plus déductible.",
+          "source": "Service-Public, PER individuel",
+          "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
+        },
+        {
+          "texte": "La déduction est plafonnée. Pour un salarié en 2026 : 10 % des revenus d'activité de 2025, nets de frais, avec un minimum de 4 710 € et un maximum de 37 680 €. L'épargne retraite de l'entreprise peut réduire ce plafond. Le montant personnel figure sur l'avis d'impôt.",
+          "source": "Service-Public, PER individuel",
+          "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
+        },
+        {
+          "texte": "L'économie dépend du taux marginal, celui de la tranche la plus haute du foyer : 0, 11, 30, 41 ou 45 %. Seule la part du revenu située dans cette tranche est taxée à ce taux.",
+          "source": "Service-Public, barème de l'impôt",
+          "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1419"
+        },
+        {
+          "texte": "À la sortie en capital, les versements déduits s'ajoutent aux revenus de l'année et sont imposés au barème, sans abattement de 10 %. Les gains supportent 31,4 % : 12,8 % d'impôt et 18,6 % de prélèvements sociaux.",
+          "source": "Service-Public, PER individuel",
+          "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
+        },
+        {
+          "texte": "Si le client a renoncé à la déduction, ses versements ressortent en capital sans impôt ni prélèvements sociaux. Seuls les gains sont taxés, à 31,4 % également.",
+          "source": "Service-Public, PER individuel",
+          "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
+        }
+      ],
+      "exemple": {
+        "titre": "10 000 € versés et déduits à 30 %, puis récupérés en capital à 11 %",
+        "lignes": [
+          {
+            "label": "Impôt économisé à l'entrée",
+            "valeur": "3 000 €"
+          },
+          {
+            "label": "Impôt sur ces versements à la sortie",
+            "valeur": "1 100 €"
+          },
+          {
+            "label": "Écart en faveur du client",
+            "valeur": "1 900 €"
+          },
+          {
+            "label": "Même calcul s'il reste à 30 %",
+            "valeur": "0 €"
+          }
+        ],
+        "note": "Hypothèses : versement dans le plafond, sommes entièrement taxées dans la tranche indiquée, barème inchangé. Gains, frais et effet du temps ne sont pas comptés."
+      },
+      "aDire": "Avant de parler d'économie d'impôt, regardons ensemble vos revenus d'aujourd'hui et ceux que vous aurez à la retraite.",
+      "attention": "L'argent est en principe bloqué jusqu'à la retraite, sauf accident de la vie prévu par la loi ou achat de la résidence principale. Un gros retrait en une fois peut faire monter de tranche : le capital peut être versé en plusieurs fois. La rente suit d'autres règles. Plafonds et taux lus fin décembre 2026 : revérifie-les après la publication de la loi de finances pour 2027.",
+      "questions": [
+        {
+          "q": "Un client de 72 ans verse 5 000 € sur son PER en 2026. Peut-il les déduire de son revenu imposable ?",
+          "choix": [
+            "Non, après 70 ans le versement n'est plus déductible",
+            "Oui, dans la limite de son plafond",
+            "Oui, mais seulement pour la moitié",
+            "Non, et il n'a plus le droit de verser"
+          ],
+          "pourquoi": "Depuis le 1er janvier 2026, on peut encore verser après 70 ans si le plan le permet, mais sans déduction."
+        },
+        {
+          "q": "Une cliente déduit 5 000 € à 30 %. À la retraite, elle récupère ces 5 000 € en capital, taxés à 11 %. Hors gains, quel est son avantage d'impôt ?",
+          "choix": [
+            "950 €",
+            "1 500 €",
+            "550 €",
+            "2 050 €"
+          ],
+          "pourquoi": "Elle économise 5 000 × 30 % = 1 500 € à l'entrée, puis paie 5 000 × 11 % = 550 € à la sortie. Il reste 950 €."
+        },
+        {
+          "q": "Un client est imposé à 30 % et le sera encore à la sortie en capital. Que lui apporte la déduction sur ses versements ?",
+          "choix": [
+            "Surtout un report : l'impôt économisé est repris à la sortie",
+            "Une économie définitive de 30 %",
+            "Rien à l'entrée, mais une sortie sans impôt"
+          ],
+          "pourquoi": "L'erreur courante est de ne regarder que l'entrée. Les versements déduits sont imposés au barème à la sortie. À taux égal, l'impôt est décalé dans le temps, pas effacé."
         }
       ]
     }
