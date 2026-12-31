@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-30",
-  "prepareLe": "2026-12-30T05:41:37Z",
+  "date": "2026-12-31",
+  "prepareLe": "2026-12-31T05:41:16Z",
   "points": [
     {
       "theme": "Fiscalité",
-      "titre": "Budget 2027 : décision attendue aujourd'hui",
-      "texte": "Le Conseil constitutionnel doit rendre sa décision sur le budget 2027 ce mercredi 30 décembre 2026, selon une source citée par l'AFP. Tant que la loi n'est pas validée puis publiée, ses mesures (barème, abattement des retraités, meublé, dons) peuvent encore changer. Pour tes clients qui veulent agir avant le 31 décembre, présente-les comme probables, pas comme acquises.",
-      "statut": "a_verifier",
-      "source": "Echos Plus",
-      "lien": "https://echosplus.com/2026/12/29/budgets-2027-les-mesures-dans-le-viseur-du-conseil-constitutionnel/"
+      "titre": "Budget 2027 : l'essentiel est validé",
+      "texte": "Le 30 décembre 2026, le Conseil constitutionnel a jugé conformes les mesures contestées qui touchent le plus tes clients : abattement de 10 % sur les pensions de retraite plafonné à 1 000 € par foyer, nouvelles règles du meublé et loyers intermédiaires relevés de 10 % (Jeanbrun). Il ne s'est prononcé que sur certains articles, et la publication au Journal officiel restait à confirmer ce matin. Pour tes clients retraités et bailleurs, tu peux préparer les calculs, en vérifiant les dates d'application dans le texte publié.",
+      "statut": "verifie",
+      "source": "Conseil constitutionnel, décision 2026-919 DC",
+      "lien": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm"
     },
     {
       "theme": "Fiscalité",
-      "titre": "Taxe foncière : bases relevées de 3,1 % en 2027",
-      "texte": "Les bases servant à calculer la taxe foncière des logements et des terrains nus montent de 3,1 % en 2027, d'après une note de l'Association des maires de France du 18 décembre 2026. La taxe foncière augmentera donc d'autant même si la commune ne touche pas à son taux ; les locaux professionnels suivent un autre calcul. À intégrer dans les charges de tes clients propriétaires, surtout les bailleurs dont la trésorerie est serrée.",
-      "statut": "a_verifier",
-      "source": "Association des maires de France",
-      "lien": "https://www.amf.asso.fr/documents-revalorisation-bases-locaux-dhabitationet-terrains-nus--31-en-2027/43460"
+      "titre": "Meublé : l'amortissement ancien garde 10 ans",
+      "texte": "La décision du 30 décembre 2026 valide la limite d'amortissement du meublé non professionnel : 2,5 % et 10 000 € par an et par foyer (1,5 % et 5 000 € en meublé de tourisme). Les amortissements non déduits avant 2027 restent utilisables jusqu'au 31 décembre 2036, mais ceux des exercices clos à partir du 1er janvier 2027 ne se reportent plus. Pour tes clients en LMNP au réel, fais chiffrer leur stock d'amortissements par leur comptable.",
+      "statut": "verifie",
+      "source": "Conseil constitutionnel, décision 2026-919 DC",
+      "lien": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm"
     },
     {
       "theme": "Fiscalité",
-      "titre": "Dispositif Jeanbrun : un cadre plus souple",
-      "texte": "Selon un article du 19 décembre 2026, le budget 2027 porte l'amortissement maximal de 8 000 à 10 000 € par an et par foyer en loyer intermédiaire, relève de 10 % les plafonds de ces loyers pour les nouveaux baux et permet de louer à un proche hors du foyer fiscal. Rien ne s'applique avant la publication de la loi. À suivre pour tes clients qui étudient un investissement locatif, surtout pour loger un parent ou un enfant.",
+      "titre": "Indemnités de départ : le plafond est validé",
+      "texte": "L'exonération d'impôt des indemnités de rupture est limitée au plafond annuel de la Sécurité sociale en vigueur le jour du versement, soit 48 060 € en 2026 et 48 900 € en 2027. Selon Légifiscal, la décision du 30 décembre 2026 valide aussi l'application aux sommes touchées en 2026. Pour tes clients partis cette année avec une grosse indemnité, prévois un impôt 2027 plus élevé et fais confirmer leur cas.",
       "statut": "a_verifier",
-      "source": "MySweetImmo",
-      "lien": "https://www.mysweetimmo.com/2026/12/19/dispositif-jeanbrun-2027-investissement-locatif/"
+      "source": "Légifiscal",
+      "lien": "https://www.legifiscal.fr/actualites-fiscales/4817-loi-finances-2027-conseil-constitutionnel-valide-essentiel-plafond-indemnites-rupture.html"
     },
     {
       "theme": "Taux",
-      "titre": "OAT 10 ans : environ 4,71 % fin décembre",
-      "texte": "L'emprunt d'État français à 10 ans était à environ 4,71 % le 29 décembre 2026, en légère hausse sur un mois. La BCE a relevé son taux de dépôt à 2,75 % le 17 décembre, et les marchés n'excluent pas une nouvelle hausse en mars. Pour tes clients qui préparent un achat à crédit, une baisse rapide des taux n'est donc pas le scénario à retenir par défaut.",
-      "statut": "a_verifier",
-      "source": "Trading Economics",
-      "lien": "https://fr.tradingeconomics.com/france/government-bond-yield"
+      "titre": "Taux d'usure : 5,53 % sur 20 ans, c'est officiel",
+      "texte": "La Banque de France a publié le 29 décembre 2026 les plafonds valables au 1er janvier 2027 pour les crédits immobiliers à taux fixe : 5,53 % à partir de 20 ans, 4,73 % de 10 à moins de 20 ans et 4,13 % sous 10 ans. Le prêt relais est plafonné à 6,64 %. Pour tes clients refusés de peu en décembre à cause du taux d'usure, le dossier peut être réétudié en janvier.",
+      "statut": "verifie",
+      "source": "Banque de France",
+      "lien": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1"
     }
   ]
 }
