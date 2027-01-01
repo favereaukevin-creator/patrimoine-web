@@ -16,6 +16,8 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const req = e.request
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return
+  // Le rappel d'agenda va droit au serveur, et son texte n'est pas gardé en copie.
+  if (new URL(req.url).pathname.endsWith('/rappel.ics')) return
   // Les résultats des agents changent chaque jour : réseau d'abord, copie si hors ligne.
   if (req.mode === 'navigate' || new URL(req.url).pathname.includes('/donnees/')) {
     e.respondWith(
