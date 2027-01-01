@@ -1,0 +1,1 @@
+var e=/(?:jusqu['’]au|\bau plus tard le|\d{2}\/\d{2}\/\d{4} au) (\d{2})\/(\d{2})\/(\d{4})/g;function t(t,n=new Date){let r=[...t.join(` `).matchAll(e)].map(e=>({texte:`${e[1]}/${e[2]}/${e[3]}`,fin:new Date(+e[3],e[2]-1,+e[1]+1)})).sort((e,t)=>t.fin.getTime()-e.fin.getTime())[0];return r&&n>=r.fin?r.texte:null}export{t};
