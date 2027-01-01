@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-31",
-  "prepareLe": "2026-12-31T05:41:16Z",
+  "date": "2027-01-01",
+  "prepareLe": "2027-01-01T05:40:58Z",
   "points": [
     {
       "theme": "Fiscalité",
-      "titre": "Budget 2027 : l'essentiel est validé",
-      "texte": "Le 30 décembre 2026, le Conseil constitutionnel a jugé conformes les mesures contestées qui touchent le plus tes clients : abattement de 10 % sur les pensions de retraite plafonné à 1 000 € par foyer, nouvelles règles du meublé et loyers intermédiaires relevés de 10 % (Jeanbrun). Il ne s'est prononcé que sur certains articles, et la publication au Journal officiel restait à confirmer ce matin. Pour tes clients retraités et bailleurs, tu peux préparer les calculs, en vérifiant les dates d'application dans le texte publié.",
+      "titre": "Budget 2027 : la loi est promulguée",
+      "texte": "La loi de finances pour 2027 porte le numéro 2026-1330 et la date du 30 décembre 2026. Le Conseil constitutionnel a censuré, en tout ou partie, 8 articles, et le ministère confirme la promulgation le 31 décembre. Pour tes clients, tu peux maintenant t'appuyer sur un texte définitif, en vérifiant la date d'application de chaque mesure : certaines touchent déjà les revenus de 2026.",
       "statut": "verifie",
-      "source": "Conseil constitutionnel, décision 2026-919 DC",
-      "lien": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm"
+      "source": "Ministère chargé du Budget",
+      "lien": "https://www.budget.gouv.fr/reperes/budget_etat/articles/LFI_2027_promulgu%C3%A9e"
     },
     {
       "theme": "Fiscalité",
-      "titre": "Meublé : l'amortissement ancien garde 10 ans",
-      "texte": "La décision du 30 décembre 2026 valide la limite d'amortissement du meublé non professionnel : 2,5 % et 10 000 € par an et par foyer (1,5 % et 5 000 € en meublé de tourisme). Les amortissements non déduits avant 2027 restent utilisables jusqu'au 31 décembre 2036, mais ceux des exercices clos à partir du 1er janvier 2027 ne se reportent plus. Pour tes clients en LMNP au réel, fais chiffrer leur stock d'amortissements par leur comptable.",
+      "titre": "Dons d'argent : jusqu'à 170 000 € sans droits par parent",
+      "texte": "La fiche officielle, vérifiée le 1er janvier 2027, confirme le don familial d'argent exonéré à 70 000 € en 2027, sans limite d'âge du donateur et sous déduction des dons du même type faits depuis 15 ans. Il se cumule avec l'abattement de 100 000 € entre parent et enfant ; au-delà de 70 000 €, un taux de 6 % est aussi possible, jusqu'à 150 000 € par donateur. Pour tes clients qui veulent aider un enfant ou un petit-enfant majeur : le don se déclare dans le mois, et un notaire peut vérifier l'équilibre entre enfants.",
       "statut": "verifie",
-      "source": "Conseil constitutionnel, décision 2026-919 DC",
-      "lien": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm"
+      "source": "Service Public, fiche F36656",
+      "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36656"
     },
     {
       "theme": "Fiscalité",
-      "titre": "Indemnités de départ : le plafond est validé",
-      "texte": "L'exonération d'impôt des indemnités de rupture est limitée au plafond annuel de la Sécurité sociale en vigueur le jour du versement, soit 48 060 € en 2026 et 48 900 € en 2027. Selon Légifiscal, la décision du 30 décembre 2026 valide aussi l'application aux sommes touchées en 2026. Pour tes clients partis cette année avec une grosse indemnité, prévois un impôt 2027 plus élevé et fais confirmer leur cas.",
-      "statut": "a_verifier",
-      "source": "Légifiscal",
-      "lien": "https://www.legifiscal.fr/actualites-fiscales/4817-loi-finances-2027-conseil-constitutionnel-valide-essentiel-plafond-indemnites-rupture.html"
+      "titre": "Bailleurs : les loyers à déclarer avant le 1er juillet",
+      "texte": "À partir de 2027, les propriétaires de logements loués doivent déclarer chaque année, avant le 1er juillet, le loyer hors charges en place au 1er janvier. Cela se fait en ligne, dans « Gérer mes biens immobiliers » sur impots.gouv.fr. Pour tes clients qui louent un logement en direct, c'est une date à noter, en plus de leur déclaration de revenus.",
+      "statut": "verifie",
+      "source": "Ministère de l'Économie, mis en ligne le 30/12/2026",
+      "lien": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027"
     },
     {
-      "theme": "Taux",
-      "titre": "Taux d'usure : 5,53 % sur 20 ans, c'est officiel",
-      "texte": "La Banque de France a publié le 29 décembre 2026 les plafonds valables au 1er janvier 2027 pour les crédits immobiliers à taux fixe : 5,53 % à partir de 20 ans, 4,73 % de 10 à moins de 20 ans et 4,13 % sous 10 ans. Le prêt relais est plafonné à 6,64 %. Pour tes clients refusés de peu en décembre à cause du taux d'usure, le dossier peut être réétudié en janvier.",
+      "theme": "Réglementation",
+      "titre": "PTZ : ouvert aux jeunes parents déjà propriétaires",
+      "texte": "Le prêt à taux zéro est prolongé jusqu'au 31 décembre 2030. Dès 2027, un ménage qui attend un enfant ou en a un de moins de trois ans peut y accéder même s'il est déjà propriétaire, mais un arrêté doit préciser les justificatifs. Pour les offres émises à partir du 1er avril 2027, les moins de 35 ans y auront droit dans l'ancien avec travaux partout en France, sous réserve des autres conditions : utile pour tes jeunes clients qui préparent un achat.",
       "statut": "verifie",
-      "source": "Banque de France",
-      "lien": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1"
+      "source": "Ministère de l'Économie, mis en ligne le 30/12/2026",
+      "lien": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027"
     }
   ]
 }
