@@ -1,0 +1,1 @@
+import{t}from"./offres-B8bpPZWr.js";import{c as e}from"./index-BUc7fdvU.js";var n=e();function r({lignes:e}){let r=t(e);return r?n.jsxs(`span`,{className:`offre-terminee`,children:[`Terminée le `,r]}):null}export{r as t};
