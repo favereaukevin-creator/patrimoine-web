@@ -1,18 +1,26 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/patrimoine-web/apercu/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Outil de travail, pas une vitrine : on ne veut pas le voir remonter
-         dans les moteurs de recherche. Le site public, c'est Lignée. -->
-    <meta name="robots" content="noindex, nofollow" />
-    <meta name="description" content="Outils de simulation patrimoniale — usage interne." />
-    <title>Sillon — Outils conseil</title>
-    <script type="module" crossorigin src="/patrimoine-web/apercu/assets/index-CrUhtX0O.js"></script>
-    <link rel="stylesheet" crossorigin href="/patrimoine-web/apercu/assets/index-JapFbHvb.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Cette adresse de Sillon est fermée</title>
+<style>
+body{margin:0;font:17px/1.55 system-ui,-apple-system,sans-serif;background:#F7F4EC;color:#16323A}
+main{max-width:34rem;margin:0 auto;padding:12vh 1.25rem 3rem}
+h1{font-size:1.7rem;line-height:1.2;margin:0 0 1rem}
+a.bouton{display:inline-block;margin:.5rem 0 1.25rem;padding:.75rem 1.2rem;border-radius:.6rem;background:#0F4C5C;color:#fff;text-decoration:none}
+a{color:#0F4C5C}a:focus-visible{outline:3px solid #C98B2B;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Cette adresse de Sillon est fermée</h1>
+  <p>Cet aperçu a été remplacé. Ce que tu as saisi ici n’est pas effacé : tu le retrouves à l’adresse actuelle, avec ce même navigateur.</p>
+  <a class="bouton" href="https://favereaukevin-creator.github.io/sillon-pilote/refonte/">Ouvrir Sillon</a>
+</main>
+<script>
+// L'ancienne copie hors ligne de cette adresse, et elle seule : les données et les autres versions restent.
+if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(function (l) { l.forEach(function (r) { if (new URL(r.scope).pathname === '/patrimoine-web/apercu/') r.unregister() }) })
+if ('caches' in window) caches.keys().then(function (l) { l.forEach(function (n) { if (/^sillon-sillon-pilote-[0-9a-f]{12}$/.test(n)) caches.delete(n) }) })
+</script>
+</body>
 </html>
