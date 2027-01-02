@@ -1,13 +1,13 @@
 {
-  "date": "2027-01-01",
-  "prepareLe": "2027-01-01T05:14:15Z",
+  "date": "2027-01-02",
+  "prepareLe": "2027-01-02T05:17:52Z",
   "fiches": [
     {
       "id": "tresorerie-trois-poches",
       "theme": "entreprise",
       "titre": "Trésorerie d'entreprise : trier avant de placer",
       "date": "2026-12-29",
-      "reluLe": "2026-12-30",
+      "reluLe": "2027-01-02",
       "essentiel": "Avant de parler de placement à un chef d'entreprise, sépare sa trésorerie en trois : ce qui paie les prochains mois, ce qui attend un projet daté, et ce qui dort vraiment. Seule la troisième partie peut supporter une durée longue.",
       "points": [
         {
@@ -45,37 +45,37 @@
         "note": "Le taux de 2 % est une hypothèse pour le calcul, pas une offre du marché. L'argent reste dans la société : le sortir vers le dirigeant est une autre étape, avec sa propre fiscalité."
       },
       "aDire": "Sur vos comptes, quelle somme doit rester disponible pour les salaires, la TVA et l'impôt des six prochains mois ?",
-      "attention": "Fais valider le traitement comptable et fiscal par l'expert-comptable avant toute souscription au nom de la société. Le taux et le seuil de l'impôt sur les sociétés sont ceux de la page officielle vérifiée en février 2026 : la loi de finances pour 2027 peut les changer.",
+      "attention": "Fais valider le traitement comptable et fiscal par l'expert-comptable avant toute souscription au nom de la société. Le taux et le seuil de l'impôt sur les sociétés viennent d'une page officielle vérifiée en février 2026, donc avant la loi de finances pour 2027 : fais confirmer le seuil de 42 500 € avant de chiffrer un exercice 2027.",
       "questions": [
         {
-          "q": "Une société a 250 000 € sur ses comptes dans une seule banque. Quelle somme est couverte par la garantie des dépôts ?",
+          "q": "Une entreprise hésite entre deux supports. Lequel est couvert par la garantie des dépôts, dans la limite de 100 000 € ?",
           "choix": [
-            "100 000 €",
-            "250 000 €",
-            "70 000 €",
-            "Rien, la garantie est réservée aux particuliers"
+            "Le compte à terme ouvert dans une banque",
+            "Le contrat de capitalisation souscrit chez un assureur",
+            "Les deux",
+            "Aucun, la garantie exclut les entreprises"
           ],
-          "pourquoi": "Le plafond est de 100 000 € par client et par établissement, entreprises comprises. Les comptes ouverts dans une même banque s'additionnent."
+          "pourquoi": "La garantie couvre les dépôts des entreprises, comptes à terme compris. Elle ne couvre pas un contrat de capitalisation souscrit auprès d'un assureur."
         },
         {
-          "q": "Une société signe un contrat de capitalisation chez un assureur avec 200 000 €. Que couvre la garantie des dépôts ?",
+          "q": "Une société a droit au taux réduit, avec un seuil de 42 500 €. Son bénéfice est de 60 000 €. Quel est son impôt sur les sociétés ?",
           "choix": [
-            "Rien sur ce contrat",
-            "100 000 €",
-            "200 000 €",
-            "Seulement les gains"
+            "10 750 €",
+            "15 000 €",
+            "9 000 €",
+            "6 375 €"
           ],
-          "pourquoi": "Le Fonds de garantie des dépôts classe le contrat de capitalisation souscrit auprès d'un assureur parmi les produits non couverts par cette garantie."
+          "pourquoi": "42 500 × 15 % = 6 375 €. Le reste, 17 500 €, est taxé à 25 %, soit 4 375 €. Total : 10 750 €. Dépasser le seuil ne fait pas perdre le taux réduit sur la première tranche."
         },
         {
-          "q": "Une société éligible au taux réduit fait 42 500 € de bénéfice. Quel est son impôt sur les sociétés ?",
+          "q": "Une société détient un contrat dont la valeur finale est inconnue. Elle n'a rien retiré cette année. Que dis-tu au dirigeant ?",
           "choix": [
-            "6 375 €",
-            "10 625 €",
-            "4 250 €",
-            "Zéro, elle est sous le seuil"
+            "Un gain forfaitaire peut être à déclarer, même sans retrait",
+            "Sans retrait, il n'y a jamais rien à déclarer",
+            "L'impôt est dû sur toute la valeur du contrat",
+            "Le contrat échappe à l'impôt sur les sociétés"
           ],
-          "pourquoi": "Le taux de 15 % s'applique jusqu'à 42 500 € : 42 500 × 15 % = 6 375 €. Le taux de 25 % ne commence qu'au-delà."
+          "pourquoi": "L'erreur courante est d'appliquer à une société la logique d'un particulier. Selon les conditions du contrat, un gain calculé au forfait peut s'ajouter au résultat chaque année. L'expert-comptable doit le prévoir."
         }
       ]
     },
@@ -252,7 +252,7 @@
       "theme": "credit",
       "titre": "Pourquoi emprunter quand on a déjà l'argent ?",
       "date": "2026-12-29",
-      "reluLe": "2026-12-29",
+      "reluLe": "2027-01-02",
       "essentiel": "Emprunter permet de garder son épargne disponible et d'acheter un bien que l'on rembourse avec le temps. Mais le crédit a un coût, et il amplifie aussi les mauvaises décisions. La bonne question n'est pas « combien », c'est « pour quoi faire ».",
       "points": [
         {
@@ -298,34 +298,33 @@
       "attention": "Un investissement financé à crédit peut perdre de la valeur alors que les mensualités restent dues. Montre toujours le cas où les revenus baissent. Et conseiller un crédit demande d'être habilité pour cela.",
       "questions": [
         {
-          "q": "Un client gagne 4 000 € par mois et n'a aucun crédit. Quelle mensualité maximale respecte la règle des 35 % ?",
+          "q": "Un dossier dépasse 35 % d'endettement. La banque peut-elle quand même l'accepter ?",
           "choix": [
-            "1 400 €",
-            "1 320 €",
-            "1 600 €",
-            "2 000 €"
+            "Oui, dans la limite de 20 % de ses nouveaux crédits du trimestre",
+            "Non, la règle ne prévoit aucun écart",
+            "Oui, sans limite, si le client a de l'épargne",
+            "Oui, mais seulement pour un investissement locatif"
           ],
-          "pourquoi": "35 % de 4 000 € font 1 400 €. L'assurance de l'emprunt compte dans ce total : la mensualité du crédit seul doit donc être un peu plus basse."
+          "pourquoi": "La banque a une marge de 20 % de ses nouveaux crédits immobiliers par trimestre. Au moins 70 % de cette marge va à l'achat de la résidence principale : un investisseur passe donc plus difficilement."
         },
         {
-          "q": "Un investissement loué vide, au régime réel, est en déficit à cause des intérêts d'emprunt. Que devient cette part du déficit ?",
+          "q": "Logement loué vide, au réel : 6 000 € de loyers, 8 000 € d'intérêts d'emprunt, 3 000 € d'autres charges. Quelle part du déficit réduit le revenu global ?",
           "choix": [
-            "Elle se reporte sur les revenus fonciers des 10 années suivantes",
-            "Elle se déduit du salaire sans limite",
-            "Elle est perdue",
-            "Elle est remboursée par l'État"
+            "3 000 €",
+            "5 000 €",
+            "2 000 €",
+            "Rien"
           ],
-          "pourquoi": "Seule la part du déficit qui vient des autres charges peut réduire le revenu global, dans une limite. Celle des intérêts attend des revenus fonciers futurs."
+          "pourquoi": "Le déficit est de 5 000 €. Les intérêts dépassent les loyers de 2 000 € : cette part attend des revenus fonciers, pendant 10 ans au plus. Les 3 000 € d'autres charges réduisent le revenu global, car ils restent sous la limite de 10 700 €."
         },
         {
-          "q": "Quand un crédit immobilier enrichit-il un investisseur ?",
+          "q": "Après impôt et frais, un bien rapporte 3 % par an en tout. Le crédit qui le finance coûte 3,5 %. Que fait l'emprunt ?",
           "choix": [
-            "Quand ce que rapporte le bien, après impôt et frais, dépasse le coût du crédit",
-            "Toujours, grâce à l'effet de levier",
-            "Dès que les loyers existent",
-            "Quand la durée dépasse 20 ans"
+            "Il réduit le résultat du client",
+            "Il augmente le résultat, comme tout effet de levier",
+            "Il ne change rien, le locataire rembourse"
           ],
-          "pourquoi": "L'effet de levier joue dans les deux sens. Si le bien rapporte moins que ne coûte l'emprunt, le crédit creuse la perte."
+          "pourquoi": "L'erreur courante est de croire que le levier joue toujours dans le bon sens. Ici, chaque euro emprunté coûte plus qu'il ne rapporte. Garder son épargne disponible peut rester une raison d'emprunter, mais elle a un prix."
         }
       ]
     },
@@ -423,7 +422,7 @@
       "theme": "retraite",
       "titre": "PER : l'impôt économisé aujourd'hui, l'impôt payé demain",
       "date": "2026-12-31",
-      "reluLe": "2026-12-31",
+      "reluLe": "2027-01-02",
       "essentiel": "Un client te demande combien le PER lui fait économiser d'impôt. La vraie réponse compare deux moments : sa tranche d'imposition quand il verse, et celle qu'il aura quand il récupérera son argent. Si la seconde est plus basse, la déduction est intéressante. Sinon, elle repousse surtout l'impôt.",
       "points": [
         {
@@ -432,7 +431,7 @@
           "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
         },
         {
-          "texte": "La déduction est plafonnée. Pour un salarié en 2026 : 10 % des revenus d'activité de 2025, nets de frais, avec un minimum de 4 710 € et un maximum de 37 680 €. L'épargne retraite de l'entreprise peut réduire ce plafond. Le montant personnel figure sur l'avis d'impôt.",
+          "texte": "La déduction est plafonnée. Pour les versements d'un salarié en 2027 : 10 % des revenus d'activité de 2026, nets de frais, avec un minimum de 4 806 € et un maximum de 38 448 €. L'épargne retraite de l'entreprise peut réduire ce plafond. Le montant personnel figure sur l'avis d'impôt.",
           "source": "Service-Public, PER individuel",
           "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
         },
@@ -475,38 +474,42 @@
         "note": "Hypothèses : versement dans le plafond, sommes entièrement taxées dans la tranche indiquée, barème inchangé. Gains, frais et effet du temps ne sont pas comptés."
       },
       "aDire": "Avant de parler d'économie d'impôt, regardons ensemble vos revenus d'aujourd'hui et ceux que vous aurez à la retraite.",
-      "attention": "L'argent est en principe bloqué jusqu'à la retraite, sauf accident de la vie prévu par la loi ou achat de la résidence principale. Un gros retrait en une fois peut faire monter de tranche : le capital peut être versé en plusieurs fois. La rente suit d'autres règles. Plafonds et taux lus fin décembre 2026 : revérifie-les après la publication de la loi de finances pour 2027.",
+      "attention": "L'argent est en principe bloqué jusqu'à la retraite, sauf accident de la vie prévu par la loi ou achat de la résidence principale. Un gros retrait en une fois peut faire monter de tranche : le capital peut être versé en plusieurs fois. La rente suit d'autres règles, et le plafond des indépendants aussi. Plafonds et taux relus le 2 janvier 2027 : ils peuvent changer chaque année.",
       "questions": [
         {
-          "q": "Un client de 72 ans verse 5 000 € sur son PER en 2026. Peut-il les déduire de son revenu imposable ?",
+          "q": "Une salariée a gagné 30 000 € nets de frais en 2026. Hors reports et épargne d'entreprise, combien peut-elle déduire au plus pour ses versements de 2027 ?",
           "choix": [
-            "Non, après 70 ans le versement n'est plus déductible",
-            "Oui, dans la limite de son plafond",
-            "Oui, mais seulement pour la moitié",
-            "Non, et il n'a plus le droit de verser"
+            "4 806 €",
+            "3 000 €",
+            "4 710 €",
+            "38 448 €"
           ],
-          "pourquoi": "Depuis le 1er janvier 2026, on peut encore verser après 70 ans si le plan le permet, mais sans déduction."
+          "pourquoi": "10 % de 30 000 € font 3 000 €. C'est moins que le minimum prévu : elle a donc droit à 4 806 €. Le chiffre de 4 710 € valait pour les versements de 2026."
         },
         {
-          "q": "Une cliente déduit 5 000 € à 30 %. À la retraite, elle récupère ces 5 000 € en capital, taxés à 11 %. Hors gains, quel est son avantage d'impôt ?",
+          "q": "Un client sort 20 000 € en capital : 14 000 € de versements déduits, taxés à 11 %, et 6 000 € de gains, taxés à 31,4 %. Que paie-t-il ?",
           "choix": [
-            "950 €",
-            "1 500 €",
-            "550 €",
-            "2 050 €"
+            "3 424 €",
+            "1 540 €",
+            "2 200 €",
+            "6 280 €"
           ],
-          "pourquoi": "Elle économise 5 000 × 30 % = 1 500 € à l'entrée, puis paie 5 000 × 11 % = 550 € à la sortie. Il reste 950 €."
+          "pourquoi": "Versements : 14 000 × 11 % = 1 540 €. Gains : 6 000 × 31,4 % = 1 884 €. Total : 3 424 €. Les versements et les gains ne suivent pas la même règle."
         },
         {
-          "q": "Un client est imposé à 30 % et le sera encore à la sortie en capital. Que lui apporte la déduction sur ses versements ?",
+          "q": "Un client a renoncé à déduire ses versements. Il craint d'être taxé sur tout son capital à la sortie. Que lui réponds-tu ?",
           "choix": [
-            "Surtout un report : l'impôt économisé est repris à la sortie",
-            "Une économie définitive de 30 %",
-            "Rien à l'entrée, mais une sortie sans impôt"
+            "Seuls ses gains seront taxés, pas ses versements",
+            "Tout le capital sera ajouté à ses revenus",
+            "Rien ne sera taxé, gains compris"
           ],
-          "pourquoi": "L'erreur courante est de ne regarder que l'entrée. Les versements déduits sont imposés au barème à la sortie. À taux égal, l'impôt est décalé dans le temps, pas effacé."
+          "pourquoi": "L'erreur courante est de croire que tout PER est taxé en entier à la sortie. Sans déduction à l'entrée, les versements ressortent en capital sans impôt ni prélèvements sociaux. Les gains, eux, restent taxés."
         }
-      ]
+      ],
+      "maj": {
+        "date": "2027-01-02",
+        "texte": "Nouveaux plafonds de déduction pour les versements d'un salarié en 2027 : minimum 4 806 € au lieu de 4 710 €, maximum 38 448 € au lieu de 37 680 €. Ils se calculent sur les revenus d'activité de 2026."
+      }
     },
     {
       "id": "compte-courant-associe-preter-recuperer",
