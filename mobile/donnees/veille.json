@@ -1,38 +1,38 @@
 {
-  "date": "2027-01-01",
-  "prepareLe": "2027-01-01T05:40:58Z",
+  "date": "2027-01-02",
+  "prepareLe": "2027-01-02T05:40:15Z",
   "points": [
     {
       "theme": "Fiscalité",
-      "titre": "Budget 2027 : la loi est promulguée",
-      "texte": "La loi de finances pour 2027 porte le numéro 2026-1330 et la date du 30 décembre 2026. Le Conseil constitutionnel a censuré, en tout ou partie, 8 articles, et le ministère confirme la promulgation le 31 décembre. Pour tes clients, tu peux maintenant t'appuyer sur un texte définitif, en vérifiant la date d'application de chaque mesure : certaines touchent déjà les revenus de 2026.",
+      "titre": "TVA à 10 % sur le neuf mis en location",
+      "texte": "Du 1er janvier 2027 au 31 décembre 2028, un particulier qui achète en métropole un logement neuf dans un immeuble collectif peut payer 10 % de TVA au lieu de 20 %. Il doit s'engager à le louer vide, comme résidence principale, pendant neuf ans, avec des plafonds de loyers et de ressources des locataires. Pour tes clients qui pensent au locatif neuf : la page officielle ne détaille ni ces plafonds ni le cumul avec les autres dispositifs, à faire confirmer avant de signer.",
       "statut": "verifie",
-      "source": "Ministère chargé du Budget",
-      "lien": "https://www.budget.gouv.fr/reperes/budget_etat/articles/LFI_2027_promulgu%C3%A9e"
+      "source": "Ministère de l'Économie, mis en ligne le 30/12/2026",
+      "lien": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027"
     },
     {
       "theme": "Fiscalité",
-      "titre": "Dons d'argent : jusqu'à 170 000 € sans droits par parent",
-      "texte": "La fiche officielle, vérifiée le 1er janvier 2027, confirme le don familial d'argent exonéré à 70 000 € en 2027, sans limite d'âge du donateur et sous déduction des dons du même type faits depuis 15 ans. Il se cumule avec l'abattement de 100 000 € entre parent et enfant ; au-delà de 70 000 €, un taux de 6 % est aussi possible, jusqu'à 150 000 € par donateur. Pour tes clients qui veulent aider un enfant ou un petit-enfant majeur : le don se déclare dans le mois, et un notaire peut vérifier l'équilibre entre enfants.",
-      "statut": "verifie",
-      "source": "Service Public, fiche F36656",
-      "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36656"
-    },
-    {
-      "theme": "Fiscalité",
-      "titre": "Bailleurs : les loyers à déclarer avant le 1er juillet",
-      "texte": "À partir de 2027, les propriétaires de logements loués doivent déclarer chaque année, avant le 1er juillet, le loyer hors charges en place au 1er janvier. Cela se fait en ligne, dans « Gérer mes biens immobiliers » sur impots.gouv.fr. Pour tes clients qui louent un logement en direct, c'est une date à noter, en plus de leur déclaration de revenus.",
+      "titre": "Frais de scolarité : la réduction d'impôt disparaît",
+      "texte": "La réduction d'impôt pour enfant scolarisé (61 € au collège, 153 € au lycée, 183 € dans le supérieur) est supprimée. Cela joue dès l'impôt sur les revenus de 2026, déclarés au printemps 2027. Pour tes clients avec des enfants au collège, au lycée ou étudiants : pense à la retirer de tes estimations d'impôt.",
       "statut": "verifie",
       "source": "Ministère de l'Économie, mis en ligne le 30/12/2026",
       "lien": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027"
     },
     {
       "theme": "Réglementation",
-      "titre": "PTZ : ouvert aux jeunes parents déjà propriétaires",
-      "texte": "Le prêt à taux zéro est prolongé jusqu'au 31 décembre 2030. Dès 2027, un ménage qui attend un enfant ou en a un de moins de trois ans peut y accéder même s'il est déjà propriétaire, mais un arrêté doit préciser les justificatifs. Pour les offres émises à partir du 1er avril 2027, les moins de 35 ans y auront droit dans l'ancien avec travaux partout en France, sous réserve des autres conditions : utile pour tes jeunes clients qui préparent un achat.",
+      "titre": "Contrats non réclamés : l'État prélève 40 %",
+      "texte": "Au 1er janvier 2027, l'État prélève 40 % des sommes oubliées que la Caisse des dépôts détenait au 31 décembre 2026 : comptes inactifs, assurances vie et contrats de capitalisation non réclamés. Les titulaires et bénéficiaires gardent leur droit : s'ils réclament dans les délais légaux, tout leur est rendu. Pour tes clients, c'est l'occasion de relire la clause bénéficiaire et de vérifier que leurs proches connaissent l'existence du contrat.",
       "statut": "verifie",
       "source": "Ministère de l'Économie, mis en ligne le 30/12/2026",
       "lien": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027"
+    },
+    {
+      "theme": "Taux",
+      "titre": "Crédit immobilier : près de 4 % sur 20 ans",
+      "texte": "Au 1er janvier 2027, le courtier Empruntis affiche des taux moyens de 3,87 % sur 15 ans, 3,97 % sur 20 ans et 4,03 % sur 25 ans. Il les indique en hausse jusqu'à 20 ans et stables sur 25 ans. Pour tes clients qui préparent un achat ou une SCPI à crédit : ce sont les chiffres d'un seul courtier, refais la simulation avec une offre récente de leur banque.",
+      "statut": "a_verifier",
+      "source": "Empruntis, taux constatés le 01/01/2027",
+      "lien": "https://www.empruntis.com/financement/taux-immobilier/"
     }
   ]
 }
